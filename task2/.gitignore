@@ -1,0 +1,6 @@
+# Keep the selected handoff model; exploratory models/caches remain ignored.
+!model/improved_svm.joblib
+local/
+**/cache/
+**/.mplconfig/
+**/crop_previews/

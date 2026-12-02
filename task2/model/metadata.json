@@ -1,0 +1,72 @@
+{
+  "split_source": "reused Task 2 split; original Task 1 membership unverified",
+  "parent_metadata": "../results/run_metadata.json",
+  "dataset_sha256": "d0eca964238f1dd54b8b4f1f4022a663b33fe4410b35542712a1ddd0c2738dda",
+  "versions": {
+    "torch": "2.15.0",
+    "torchvision": "0.29.2",
+    "scikit-learn": "1.9.1",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "Pillow": "13.0.0",
+    "joblib": "1.6.0",
+    "matplotlib": "3.11.2"
+  },
+  "train_images": 88,
+  "validation_images": 24,
+  "selection": "mean accuracy on five training-only chip-grouped folds",
+  "kernel": "rbf",
+  "grid": {
+    "scale": [
+      "passthrough",
+      "StandardScaler()",
+      "Normalizer()"
+    ],
+    "classifier__C": [
+      0.1,
+      1.0,
+      10.0,
+      100.0
+    ],
+    "classifier__gamma": [
+      "scale",
+      0.0001,
+      0.001,
+      0.01,
+      0.1,
+      1.0
+    ],
+    "classifier__class_weight": [
+      null,
+      "balanced"
+    ]
+  },
+  "validation_note": "Repeatedly inspected development set; independent final test required.",
+  "best_parameters": {
+    "classifier__C": 10.0,
+    "classifier__class_weight": null,
+    "classifier__gamma": "scale",
+    "scale": "passthrough"
+  },
+  "mean_cv_accuracy": 0.8819444444444444,
+  "validation_metrics": {
+    "Accuracy": 0.9166666666666666,
+    "Precision": 1.0,
+    "Recall": 0.8,
+    "F1": 0.8888888888888888,
+    "True negatives": 14,
+    "False positives": 0,
+    "False negatives": 2,
+    "True positives": 8
+  },
+  "model_sha256": "9d9e9b82aa9991929b44340eaf0dabfb385ebf1ef6a8f63914eb4906ac206736",
+  "split_sha256": "59620fd026aa855ecaac4385cece1d54b343500951db9ba37ad6c79f2c445db4",
+  "model_file": "improved_svm.joblib",
+  "split_file": "../results/dataset_split.csv",
+  "reference_predictions": "../results/validation_predictions.csv",
+  "pretrained_weights": "ResNet50_Weights.IMAGENET1K_V2",
+  "pretrained_url": "https://download.pytorch.org/models/resnet50-11ad3fa6.pth",
+  "pretrained_sha256": "11ad3fa62ca79e40addfd354a8ec4b7c75143b3038b8d2a807fbc68deab379ca",
+  "inference": "RGB -> weight preset transforms -> frozen 2048 ResNet features -> RBF SVM; no chip crop or feature scaling",
+  "python_version": "3.12.14"
+}
