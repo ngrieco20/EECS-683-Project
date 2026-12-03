@@ -1,0 +1,9 @@
+# Tested with Python 3.12; Task 1 requirements remain unchanged.
+torch==2.15.0
+torchvision==0.29.2
+scikit-learn==1.9.1
+numpy==2.5.5
+pandas==3.1.2
+Pillow==13.0.0
+joblib==1.6.0
+scipy==1.18.1
