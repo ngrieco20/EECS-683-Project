@@ -84,7 +84,73 @@ of the images changed and every authentic image is predicted counterfeit.
 
 ## Task 3(d): Analysis
 
-TODO (written by the Task 3 author after reviewing the results).
+**Ranking (within the tested ranges).** Resolution has by far the largest impact,
+followed by strong brightening; small rotations have a minor effect, and 180° rotation
+and mirroring have almost none.
+
+| Parameter | Worst tested level | Accuracy (original 91.7%, 22/24) | Changed predictions |
+|---|---|---|---|
+| Resolution | 60 px and 30 px | 41.7% (10/24) | 16 of 24 |
+| Brightness | 1.6 | 79.2% (19/24) | 3 |
+| Orientation | 15° | 87.5% (21/24) | 3 |
+| Orientation | 180° / mirror | 95.8% (23/24) | 1 |
+
+**Resolution.** The model already resizes every 2560×1920 photo to 232 px on the
+short side before ResNet-50 sees it, so reducing resolution to 240 px changed only one
+near-boundary image. Below that, real detail is lost: at 120 px accuracy holds (91.7%) but
+two authentic back views (A-D-64QFP-24B, A-D-64QFP-32B) become false positives, and at
+60 px and below every image is classified counterfeit (all 14 authentic images become
+false positives; recall is 100% only because nothing is called authentic). The mean margin
+of authentic images falls from +0.89 (original) to +0.15 (120 px), −0.51 (60 px) and
+−0.84 (30 px). In some images the chip occupies only a small part of the frame (e.g.
+A-D-64QFP-24F-D), so at 60 px its markings, surface texture and pins shrink to a few
+blurred pixels. ImageNet-trained CNNs rely heavily on texture (Geirhos et al., 2019), so
+removing it plausibly changes the features the SVM depends on.
+
+**Brightness.** Predictions changed little across 0.4–1.4 (at most two per level), but
+the effect grows at the bright extreme: 1.6 produced three false positives, and the mean
+authentic margin fell to +0.27 (from +0.89), versus +0.66 at the darkest level, 0.4.
+ResNet's input normalization uses fixed ImageNet statistics, so it does not compensate for
+lighting. Brightening also saturates the image: the share of pixels with a channel at 255
+rises from 55% to 75% on average at 1.6 (up to 98% for one image). Because the background
+is already white, the newly clipped pixels are likely the metal leads, light package
+surfaces and edges, erasing detail there (see `results/verification/examples.png`).
+Darkening scales pixel values down without clipping, which may explain its milder effect.
+
+**Orientation.** 180° rotation and mirroring reverse the marking text but are lossless
+pixel rearrangements, and each changed only one prediction, which suggests the model does
+not depend on text direction. Small rotations (5°, 15°) changed slightly more (2 and 3
+predictions); because these rotations interpolate pixels and fill the exposed corners,
+part of their effect may come from resampling and fill artifacts rather than the angle
+itself.
+
+**Direction of errors and security implications.** In these tests no counterfeit was
+flipped to authentic: all 52 changed predictions (condition–image pairs) moved toward
+"counterfeit" (39 new false positives, and 13 cases where one of the two baseline misses
+was caught: 9 for C-T-64QFP-12B, which sits right at the boundary with a margin of
+−0.10, and 4 for C-T-28SOP-05B, all from resolution loss). However, the mean counterfeit
+margin fell under brightening (+0.45 → +0.34 at 1.6) and 180° rotation (+0.38), and the
+baseline miss C-T-28SOP-05B became more confidently wrong under darkening (−0.24 → −0.41
+at 0.6) and every orientation change. Stronger or combined perturbations could therefore
+plausibly cause missed counterfeits; these tests do not rule out evasion. Two hypotheses
+could explain why degradation pushes predictions toward "counterfeit": resurfaced or
+remarked counterfeits often lack fine surface texture, so detail loss may resemble them;
+or the two classes may differ in how they were photographed (file-name prefixes and
+suffixes such as -SM and -D differ between groups, but their meaning is unconfirmed). The
+current data cannot separate these.
+
+**Limitations.** The validation set has 24 images from 12 chips, so one image changes
+accuracy by 4.2 points and one counterfeit changes recall by 10 points. Outside the
+60/30 px collapse, 17 of the 20 changed predictions were back views, mostly images close
+to the decision boundary, and the apparent "improvements" (e.g. 95.8% at brightness 0.4)
+are single near-boundary images tipping over, not real gains. The perturbations are
+simulated, and the validation set was also used to select the Task 2 model, so these
+results describe sensitivity on this development set, not performance on the unseen
+test set.
+
+**Reference.** Geirhos et al., "ImageNet-trained CNNs are biased towards texture;
+increasing shape bias improves accuracy and robustness," ICLR 2019.
+[arXiv:1811.12231](https://arxiv.org/abs/1811.12231)
 
 ## How to Run
 
@@ -96,7 +162,15 @@ python -m pip install -r task2/requirements.txt matplotlib==3.11.2
 python -m task3.robustness --dataset '../Larger counterfeit IC detection dataset'
 # Check the perturbation functions (no dataset or model weights needed).
 python -m unittest discover -s task3/tests
+# Independently recompute every result and compare with the CSVs (expects 308/308).
+python -m task3.verify_task3 --dataset '../Larger counterfeit IC detection dataset'
 ```
+
+`verify_task3` shares no code with `robustness.py`: it re-implements the four
+perturbations, gets labels through Task 2's own `ICDetector.predict_paths`, and
+recomputes every summary metric and all 408 per-image predictions and decision
+values. It confirms the computation, not the choice of perturbation definitions.
+`results/verification/examples.png` shows one validation image under every condition.
 
 The run takes under a minute on CPU and is deterministic: rerunning gives
 identical CSV files. Use `--output-dir` to write somewhere other than `task3/results/`.
