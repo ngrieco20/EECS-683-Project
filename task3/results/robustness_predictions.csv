@@ -1,0 +1,409 @@
+parameter,level_label,level,image_identifier,chip_id,view,true_label,reference_prediction,predicted_label,decision_value,oriented_margin,changed
+Brightness,1.0,1.000000,Authentic/A-D-08DIP-01B-SM.png,A-D-08DIP-01-SM,B,0,0,0,-0.883387,0.883387,False
+Brightness,1.0,1.000000,Authentic/A-D-08DIP-01F-SM.png,A-D-08DIP-01-SM,F,0,0,0,-0.766969,0.766969,False
+Brightness,1.0,1.000000,Authentic/A-D-08DIP-04B-SM.png,A-D-08DIP-04-SM,B,0,0,0,-0.712003,0.712003,False
+Brightness,1.0,1.000000,Authentic/A-D-08DIP-04F-SM.png,A-D-08DIP-04-SM,F,0,0,0,-1.172101,1.172101,False
+Brightness,1.0,1.000000,Authentic/A-D-08DIP-08B-SM.png,A-D-08DIP-08-SM,B,0,0,0,-1.304858,1.304858,False
+Brightness,1.0,1.000000,Authentic/A-D-08DIP-08F-SM.png,A-D-08DIP-08-SM,F,0,0,0,-0.938307,0.938307,False
+Brightness,1.0,1.000000,Authentic/A-D-16SOIC-06B-D.PNG,A-D-16SOIC-06-D,B,0,0,0,-0.393558,0.393558,False
+Brightness,1.0,1.000000,Authentic/A-D-16SOIC-06F-D.PNG,A-D-16SOIC-06-D,F,0,0,0,-0.382337,0.382337,False
+Brightness,1.0,1.000000,Authentic/A-D-64QFP-18B-SM.png,A-D-64QFP-18-SM,B,0,0,0,-0.954781,0.954781,False
+Brightness,1.0,1.000000,Authentic/A-D-64QFP-18F-SM.png,A-D-64QFP-18-SM,F,0,0,0,-0.691214,0.691214,False
+Brightness,1.0,1.000000,Authentic/A-D-64QFP-24B-D.png,A-D-64QFP-24-D,B,0,0,0,-0.748842,0.748842,False
+Brightness,1.0,1.000000,Authentic/A-D-64QFP-24F-D.png,A-D-64QFP-24-D,F,0,0,0,-1.129154,1.129154,False
+Brightness,1.0,1.000000,Authentic/A-D-64QFP-32B-D.png,A-D-64QFP-32-D,B,0,0,0,-1.028227,1.028227,False
+Brightness,1.0,1.000000,Authentic/A-D-64QFP-32F-D.png,A-D-64QFP-32-D,F,0,0,0,-1.311556,1.311556,False
+Brightness,1.0,1.000000,Counterfeit/C-E-16SOIC-08B-D.PNG,C-E-16SOIC-08-D,B,1,1,1,0.736148,0.736148,False
+Brightness,1.0,1.000000,Counterfeit/C-E-16SOIC-08F-D.PNG,C-E-16SOIC-08-D,F,1,1,1,1.058229,1.058229,False
+Brightness,1.0,1.000000,Counterfeit/C-O-08DIP-36B-D.png,C-O-08DIP-36-D,B,1,1,1,0.407799,0.407799,False
+Brightness,1.0,1.000000,Counterfeit/C-O-08DIP-36F-D.png,C-O-08DIP-36-D,F,1,1,1,0.824585,0.824585,False
+Brightness,1.0,1.000000,Counterfeit/C-O-08DIP-38B-D.png,C-O-08DIP-38-D,B,1,1,1,0.189106,0.189106,False
+Brightness,1.0,1.000000,Counterfeit/C-O-08DIP-38F-D.png,C-O-08DIP-38-D,F,1,1,1,0.626505,0.626505,False
+Brightness,1.0,1.000000,Counterfeit/C-T-28SOP-05B-SM.png,C-T-28SOP-05-SM,B,1,0,0,-0.238958,-0.238958,False
+Brightness,1.0,1.000000,Counterfeit/C-T-28SOP-05F-SM.png,C-T-28SOP-05-SM,F,1,1,1,0.399393,0.399393,False
+Brightness,1.0,1.000000,Counterfeit/C-T-64QFP-12B-SM.png,C-T-64QFP-12-SM,B,1,0,0,-0.097514,-0.097514,False
+Brightness,1.0,1.000000,Counterfeit/C-T-64QFP-12F-SM.png,C-T-64QFP-12-SM,F,1,1,1,0.589213,0.589213,False
+Resolution,original,1920.000000,Authentic/A-D-08DIP-01B-SM.png,A-D-08DIP-01-SM,B,0,0,0,-0.883387,0.883387,False
+Resolution,original,1920.000000,Authentic/A-D-08DIP-01F-SM.png,A-D-08DIP-01-SM,F,0,0,0,-0.766969,0.766969,False
+Resolution,original,1920.000000,Authentic/A-D-08DIP-04B-SM.png,A-D-08DIP-04-SM,B,0,0,0,-0.712003,0.712003,False
+Resolution,original,1920.000000,Authentic/A-D-08DIP-04F-SM.png,A-D-08DIP-04-SM,F,0,0,0,-1.172101,1.172101,False
+Resolution,original,1920.000000,Authentic/A-D-08DIP-08B-SM.png,A-D-08DIP-08-SM,B,0,0,0,-1.304858,1.304858,False
+Resolution,original,1920.000000,Authentic/A-D-08DIP-08F-SM.png,A-D-08DIP-08-SM,F,0,0,0,-0.938307,0.938307,False
+Resolution,original,1920.000000,Authentic/A-D-16SOIC-06B-D.PNG,A-D-16SOIC-06-D,B,0,0,0,-0.393558,0.393558,False
+Resolution,original,1920.000000,Authentic/A-D-16SOIC-06F-D.PNG,A-D-16SOIC-06-D,F,0,0,0,-0.382337,0.382337,False
+Resolution,original,1920.000000,Authentic/A-D-64QFP-18B-SM.png,A-D-64QFP-18-SM,B,0,0,0,-0.954781,0.954781,False
+Resolution,original,1920.000000,Authentic/A-D-64QFP-18F-SM.png,A-D-64QFP-18-SM,F,0,0,0,-0.691214,0.691214,False
+Resolution,original,1920.000000,Authentic/A-D-64QFP-24B-D.png,A-D-64QFP-24-D,B,0,0,0,-0.748842,0.748842,False
+Resolution,original,1920.000000,Authentic/A-D-64QFP-24F-D.png,A-D-64QFP-24-D,F,0,0,0,-1.129154,1.129154,False
+Resolution,original,1920.000000,Authentic/A-D-64QFP-32B-D.png,A-D-64QFP-32-D,B,0,0,0,-1.028227,1.028227,False
+Resolution,original,1920.000000,Authentic/A-D-64QFP-32F-D.png,A-D-64QFP-32-D,F,0,0,0,-1.311556,1.311556,False
+Resolution,original,1920.000000,Counterfeit/C-E-16SOIC-08B-D.PNG,C-E-16SOIC-08-D,B,1,1,1,0.736148,0.736148,False
+Resolution,original,1920.000000,Counterfeit/C-E-16SOIC-08F-D.PNG,C-E-16SOIC-08-D,F,1,1,1,1.058229,1.058229,False
+Resolution,original,1920.000000,Counterfeit/C-O-08DIP-36B-D.png,C-O-08DIP-36-D,B,1,1,1,0.407799,0.407799,False
+Resolution,original,1920.000000,Counterfeit/C-O-08DIP-36F-D.png,C-O-08DIP-36-D,F,1,1,1,0.824585,0.824585,False
+Resolution,original,1920.000000,Counterfeit/C-O-08DIP-38B-D.png,C-O-08DIP-38-D,B,1,1,1,0.189106,0.189106,False
+Resolution,original,1920.000000,Counterfeit/C-O-08DIP-38F-D.png,C-O-08DIP-38-D,F,1,1,1,0.626505,0.626505,False
+Resolution,original,1920.000000,Counterfeit/C-T-28SOP-05B-SM.png,C-T-28SOP-05-SM,B,1,0,0,-0.238958,-0.238958,False
+Resolution,original,1920.000000,Counterfeit/C-T-28SOP-05F-SM.png,C-T-28SOP-05-SM,F,1,1,1,0.399393,0.399393,False
+Resolution,original,1920.000000,Counterfeit/C-T-64QFP-12B-SM.png,C-T-64QFP-12-SM,B,1,0,0,-0.097514,-0.097514,False
+Resolution,original,1920.000000,Counterfeit/C-T-64QFP-12F-SM.png,C-T-64QFP-12-SM,F,1,1,1,0.589213,0.589213,False
+Orientation,0°,0.000000,Authentic/A-D-08DIP-01B-SM.png,A-D-08DIP-01-SM,B,0,0,0,-0.883387,0.883387,False
+Orientation,0°,0.000000,Authentic/A-D-08DIP-01F-SM.png,A-D-08DIP-01-SM,F,0,0,0,-0.766969,0.766969,False
+Orientation,0°,0.000000,Authentic/A-D-08DIP-04B-SM.png,A-D-08DIP-04-SM,B,0,0,0,-0.712003,0.712003,False
+Orientation,0°,0.000000,Authentic/A-D-08DIP-04F-SM.png,A-D-08DIP-04-SM,F,0,0,0,-1.172101,1.172101,False
+Orientation,0°,0.000000,Authentic/A-D-08DIP-08B-SM.png,A-D-08DIP-08-SM,B,0,0,0,-1.304858,1.304858,False
+Orientation,0°,0.000000,Authentic/A-D-08DIP-08F-SM.png,A-D-08DIP-08-SM,F,0,0,0,-0.938307,0.938307,False
+Orientation,0°,0.000000,Authentic/A-D-16SOIC-06B-D.PNG,A-D-16SOIC-06-D,B,0,0,0,-0.393558,0.393558,False
+Orientation,0°,0.000000,Authentic/A-D-16SOIC-06F-D.PNG,A-D-16SOIC-06-D,F,0,0,0,-0.382337,0.382337,False
+Orientation,0°,0.000000,Authentic/A-D-64QFP-18B-SM.png,A-D-64QFP-18-SM,B,0,0,0,-0.954781,0.954781,False
+Orientation,0°,0.000000,Authentic/A-D-64QFP-18F-SM.png,A-D-64QFP-18-SM,F,0,0,0,-0.691214,0.691214,False
+Orientation,0°,0.000000,Authentic/A-D-64QFP-24B-D.png,A-D-64QFP-24-D,B,0,0,0,-0.748842,0.748842,False
+Orientation,0°,0.000000,Authentic/A-D-64QFP-24F-D.png,A-D-64QFP-24-D,F,0,0,0,-1.129154,1.129154,False
+Orientation,0°,0.000000,Authentic/A-D-64QFP-32B-D.png,A-D-64QFP-32-D,B,0,0,0,-1.028227,1.028227,False
+Orientation,0°,0.000000,Authentic/A-D-64QFP-32F-D.png,A-D-64QFP-32-D,F,0,0,0,-1.311556,1.311556,False
+Orientation,0°,0.000000,Counterfeit/C-E-16SOIC-08B-D.PNG,C-E-16SOIC-08-D,B,1,1,1,0.736148,0.736148,False
+Orientation,0°,0.000000,Counterfeit/C-E-16SOIC-08F-D.PNG,C-E-16SOIC-08-D,F,1,1,1,1.058229,1.058229,False
+Orientation,0°,0.000000,Counterfeit/C-O-08DIP-36B-D.png,C-O-08DIP-36-D,B,1,1,1,0.407799,0.407799,False
+Orientation,0°,0.000000,Counterfeit/C-O-08DIP-36F-D.png,C-O-08DIP-36-D,F,1,1,1,0.824585,0.824585,False
+Orientation,0°,0.000000,Counterfeit/C-O-08DIP-38B-D.png,C-O-08DIP-38-D,B,1,1,1,0.189106,0.189106,False
+Orientation,0°,0.000000,Counterfeit/C-O-08DIP-38F-D.png,C-O-08DIP-38-D,F,1,1,1,0.626505,0.626505,False
+Orientation,0°,0.000000,Counterfeit/C-T-28SOP-05B-SM.png,C-T-28SOP-05-SM,B,1,0,0,-0.238958,-0.238958,False
+Orientation,0°,0.000000,Counterfeit/C-T-28SOP-05F-SM.png,C-T-28SOP-05-SM,F,1,1,1,0.399393,0.399393,False
+Orientation,0°,0.000000,Counterfeit/C-T-64QFP-12B-SM.png,C-T-64QFP-12-SM,B,1,0,0,-0.097514,-0.097514,False
+Orientation,0°,0.000000,Counterfeit/C-T-64QFP-12F-SM.png,C-T-64QFP-12-SM,F,1,1,1,0.589213,0.589213,False
+Brightness,0.4,0.400000,Authentic/A-D-08DIP-01B-SM.png,A-D-08DIP-01-SM,B,0,0,0,-0.842728,0.842728,False
+Brightness,0.4,0.400000,Authentic/A-D-08DIP-01F-SM.png,A-D-08DIP-01-SM,F,0,0,0,-0.586204,0.586204,False
+Brightness,0.4,0.400000,Authentic/A-D-08DIP-04B-SM.png,A-D-08DIP-04-SM,B,0,0,0,-0.526841,0.526841,False
+Brightness,0.4,0.400000,Authentic/A-D-08DIP-04F-SM.png,A-D-08DIP-04-SM,F,0,0,0,-1.215522,1.215522,False
+Brightness,0.4,0.400000,Authentic/A-D-08DIP-08B-SM.png,A-D-08DIP-08-SM,B,0,0,0,-1.059678,1.059678,False
+Brightness,0.4,0.400000,Authentic/A-D-08DIP-08F-SM.png,A-D-08DIP-08-SM,F,0,0,0,-0.743678,0.743678,False
+Brightness,0.4,0.400000,Authentic/A-D-16SOIC-06B-D.PNG,A-D-16SOIC-06-D,B,0,0,0,-0.167655,0.167655,False
+Brightness,0.4,0.400000,Authentic/A-D-16SOIC-06F-D.PNG,A-D-16SOIC-06-D,F,0,0,0,-0.453888,0.453888,False
+Brightness,0.4,0.400000,Authentic/A-D-64QFP-18B-SM.png,A-D-64QFP-18-SM,B,0,0,0,-0.776921,0.776921,False
+Brightness,0.4,0.400000,Authentic/A-D-64QFP-18F-SM.png,A-D-64QFP-18-SM,F,0,0,0,-0.508917,0.508917,False
+Brightness,0.4,0.400000,Authentic/A-D-64QFP-24B-D.png,A-D-64QFP-24-D,B,0,0,0,-0.675293,0.675293,False
+Brightness,0.4,0.400000,Authentic/A-D-64QFP-24F-D.png,A-D-64QFP-24-D,F,0,0,0,-0.242477,0.242477,False
+Brightness,0.4,0.400000,Authentic/A-D-64QFP-32B-D.png,A-D-64QFP-32-D,B,0,0,0,-0.858540,0.858540,False
+Brightness,0.4,0.400000,Authentic/A-D-64QFP-32F-D.png,A-D-64QFP-32-D,F,0,0,0,-0.553187,0.553187,False
+Brightness,0.4,0.400000,Counterfeit/C-E-16SOIC-08B-D.PNG,C-E-16SOIC-08-D,B,1,1,1,0.849315,0.849315,False
+Brightness,0.4,0.400000,Counterfeit/C-E-16SOIC-08F-D.PNG,C-E-16SOIC-08-D,F,1,1,1,0.991253,0.991253,False
+Brightness,0.4,0.400000,Counterfeit/C-O-08DIP-36B-D.png,C-O-08DIP-36-D,B,1,1,1,0.643687,0.643687,False
+Brightness,0.4,0.400000,Counterfeit/C-O-08DIP-36F-D.png,C-O-08DIP-36-D,F,1,1,1,1.308833,1.308833,False
+Brightness,0.4,0.400000,Counterfeit/C-O-08DIP-38B-D.png,C-O-08DIP-38-D,B,1,1,1,0.082961,0.082961,False
+Brightness,0.4,0.400000,Counterfeit/C-O-08DIP-38F-D.png,C-O-08DIP-38-D,F,1,1,1,0.336116,0.336116,False
+Brightness,0.4,0.400000,Counterfeit/C-T-28SOP-05B-SM.png,C-T-28SOP-05-SM,B,1,0,0,-0.376046,-0.376046,False
+Brightness,0.4,0.400000,Counterfeit/C-T-28SOP-05F-SM.png,C-T-28SOP-05-SM,F,1,1,1,0.419447,0.419447,False
+Brightness,0.4,0.400000,Counterfeit/C-T-64QFP-12B-SM.png,C-T-64QFP-12-SM,B,1,0,1,0.027758,0.027758,True
+Brightness,0.4,0.400000,Counterfeit/C-T-64QFP-12F-SM.png,C-T-64QFP-12-SM,F,1,1,1,0.536686,0.536686,False
+Brightness,0.6,0.600000,Authentic/A-D-08DIP-01B-SM.png,A-D-08DIP-01-SM,B,0,0,0,-0.884031,0.884031,False
+Brightness,0.6,0.600000,Authentic/A-D-08DIP-01F-SM.png,A-D-08DIP-01-SM,F,0,0,0,-0.718863,0.718863,False
+Brightness,0.6,0.600000,Authentic/A-D-08DIP-04B-SM.png,A-D-08DIP-04-SM,B,0,0,0,-0.538737,0.538737,False
+Brightness,0.6,0.600000,Authentic/A-D-08DIP-04F-SM.png,A-D-08DIP-04-SM,F,0,0,0,-1.156269,1.156269,False
+Brightness,0.6,0.600000,Authentic/A-D-08DIP-08B-SM.png,A-D-08DIP-08-SM,B,0,0,0,-1.052966,1.052966,False
+Brightness,0.6,0.600000,Authentic/A-D-08DIP-08F-SM.png,A-D-08DIP-08-SM,F,0,0,0,-0.700119,0.700119,False
+Brightness,0.6,0.600000,Authentic/A-D-16SOIC-06B-D.PNG,A-D-16SOIC-06-D,B,0,0,1,0.064914,-0.064914,True
+Brightness,0.6,0.600000,Authentic/A-D-16SOIC-06F-D.PNG,A-D-16SOIC-06-D,F,0,0,0,-0.209411,0.209411,False
+Brightness,0.6,0.600000,Authentic/A-D-64QFP-18B-SM.png,A-D-64QFP-18-SM,B,0,0,0,-0.888135,0.888135,False
+Brightness,0.6,0.600000,Authentic/A-D-64QFP-18F-SM.png,A-D-64QFP-18-SM,F,0,0,0,-0.533818,0.533818,False
+Brightness,0.6,0.600000,Authentic/A-D-64QFP-24B-D.png,A-D-64QFP-24-D,B,0,0,0,-0.586894,0.586894,False
+Brightness,0.6,0.600000,Authentic/A-D-64QFP-24F-D.png,A-D-64QFP-24-D,F,0,0,0,-0.277345,0.277345,False
+Brightness,0.6,0.600000,Authentic/A-D-64QFP-32B-D.png,A-D-64QFP-32-D,B,0,0,0,-0.872695,0.872695,False
+Brightness,0.6,0.600000,Authentic/A-D-64QFP-32F-D.png,A-D-64QFP-32-D,F,0,0,0,-0.802609,0.802609,False
+Brightness,0.6,0.600000,Counterfeit/C-E-16SOIC-08B-D.PNG,C-E-16SOIC-08-D,B,1,1,1,0.758635,0.758635,False
+Brightness,0.6,0.600000,Counterfeit/C-E-16SOIC-08F-D.PNG,C-E-16SOIC-08-D,F,1,1,1,0.924816,0.924816,False
+Brightness,0.6,0.600000,Counterfeit/C-O-08DIP-36B-D.png,C-O-08DIP-36-D,B,1,1,1,0.614325,0.614325,False
+Brightness,0.6,0.600000,Counterfeit/C-O-08DIP-36F-D.png,C-O-08DIP-36-D,F,1,1,1,1.357493,1.357493,False
+Brightness,0.6,0.600000,Counterfeit/C-O-08DIP-38B-D.png,C-O-08DIP-38-D,B,1,1,1,0.075151,0.075151,False
+Brightness,0.6,0.600000,Counterfeit/C-O-08DIP-38F-D.png,C-O-08DIP-38-D,F,1,1,1,0.558351,0.558351,False
+Brightness,0.6,0.600000,Counterfeit/C-T-28SOP-05B-SM.png,C-T-28SOP-05-SM,B,1,0,0,-0.406175,-0.406175,False
+Brightness,0.6,0.600000,Counterfeit/C-T-28SOP-05F-SM.png,C-T-28SOP-05-SM,F,1,1,1,0.480090,0.480090,False
+Brightness,0.6,0.600000,Counterfeit/C-T-64QFP-12B-SM.png,C-T-64QFP-12-SM,B,1,0,0,-0.048066,-0.048066,False
+Brightness,0.6,0.600000,Counterfeit/C-T-64QFP-12F-SM.png,C-T-64QFP-12-SM,F,1,1,1,0.519016,0.519016,False
+Brightness,0.8,0.800000,Authentic/A-D-08DIP-01B-SM.png,A-D-08DIP-01-SM,B,0,0,0,-0.897304,0.897304,False
+Brightness,0.8,0.800000,Authentic/A-D-08DIP-01F-SM.png,A-D-08DIP-01-SM,F,0,0,0,-0.731676,0.731676,False
+Brightness,0.8,0.800000,Authentic/A-D-08DIP-04B-SM.png,A-D-08DIP-04-SM,B,0,0,0,-0.655632,0.655632,False
+Brightness,0.8,0.800000,Authentic/A-D-08DIP-04F-SM.png,A-D-08DIP-04-SM,F,0,0,0,-1.140385,1.140385,False
+Brightness,0.8,0.800000,Authentic/A-D-08DIP-08B-SM.png,A-D-08DIP-08-SM,B,0,0,0,-1.177684,1.177684,False
+Brightness,0.8,0.800000,Authentic/A-D-08DIP-08F-SM.png,A-D-08DIP-08-SM,F,0,0,0,-0.804036,0.804036,False
+Brightness,0.8,0.800000,Authentic/A-D-16SOIC-06B-D.PNG,A-D-16SOIC-06-D,B,0,0,0,-0.175699,0.175699,False
+Brightness,0.8,0.800000,Authentic/A-D-16SOIC-06F-D.PNG,A-D-16SOIC-06-D,F,0,0,0,-0.301522,0.301522,False
+Brightness,0.8,0.800000,Authentic/A-D-64QFP-18B-SM.png,A-D-64QFP-18-SM,B,0,0,0,-0.997662,0.997662,False
+Brightness,0.8,0.800000,Authentic/A-D-64QFP-18F-SM.png,A-D-64QFP-18-SM,F,0,0,0,-0.593636,0.593636,False
+Brightness,0.8,0.800000,Authentic/A-D-64QFP-24B-D.png,A-D-64QFP-24-D,B,0,0,0,-0.637122,0.637122,False
+Brightness,0.8,0.800000,Authentic/A-D-64QFP-24F-D.png,A-D-64QFP-24-D,F,0,0,0,-0.723780,0.723780,False
+Brightness,0.8,0.800000,Authentic/A-D-64QFP-32B-D.png,A-D-64QFP-32-D,B,0,0,0,-0.758563,0.758563,False
+Brightness,0.8,0.800000,Authentic/A-D-64QFP-32F-D.png,A-D-64QFP-32-D,F,0,0,0,-1.089762,1.089762,False
+Brightness,0.8,0.800000,Counterfeit/C-E-16SOIC-08B-D.PNG,C-E-16SOIC-08-D,B,1,1,1,0.872427,0.872427,False
+Brightness,0.8,0.800000,Counterfeit/C-E-16SOIC-08F-D.PNG,C-E-16SOIC-08-D,F,1,1,1,0.993973,0.993973,False
+Brightness,0.8,0.800000,Counterfeit/C-O-08DIP-36B-D.png,C-O-08DIP-36-D,B,1,1,1,0.587271,0.587271,False
+Brightness,0.8,0.800000,Counterfeit/C-O-08DIP-36F-D.png,C-O-08DIP-36-D,F,1,1,1,1.210061,1.210061,False
+Brightness,0.8,0.800000,Counterfeit/C-O-08DIP-38B-D.png,C-O-08DIP-38-D,B,1,1,1,0.161987,0.161987,False
+Brightness,0.8,0.800000,Counterfeit/C-O-08DIP-38F-D.png,C-O-08DIP-38-D,F,1,1,1,0.598107,0.598107,False
+Brightness,0.8,0.800000,Counterfeit/C-T-28SOP-05B-SM.png,C-T-28SOP-05-SM,B,1,0,0,-0.310717,-0.310717,False
+Brightness,0.8,0.800000,Counterfeit/C-T-28SOP-05F-SM.png,C-T-28SOP-05-SM,F,1,1,1,0.525512,0.525512,False
+Brightness,0.8,0.800000,Counterfeit/C-T-64QFP-12B-SM.png,C-T-64QFP-12-SM,B,1,0,0,-0.068306,-0.068306,False
+Brightness,0.8,0.800000,Counterfeit/C-T-64QFP-12F-SM.png,C-T-64QFP-12-SM,F,1,1,1,0.597983,0.597983,False
+Brightness,1.2,1.200000,Authentic/A-D-08DIP-01B-SM.png,A-D-08DIP-01-SM,B,0,0,0,-1.070713,1.070713,False
+Brightness,1.2,1.200000,Authentic/A-D-08DIP-01F-SM.png,A-D-08DIP-01-SM,F,0,0,0,-0.586034,0.586034,False
+Brightness,1.2,1.200000,Authentic/A-D-08DIP-04B-SM.png,A-D-08DIP-04-SM,B,0,0,0,-0.691352,0.691352,False
+Brightness,1.2,1.200000,Authentic/A-D-08DIP-04F-SM.png,A-D-08DIP-04-SM,F,0,0,0,-0.972548,0.972548,False
+Brightness,1.2,1.200000,Authentic/A-D-08DIP-08B-SM.png,A-D-08DIP-08-SM,B,0,0,0,-1.011150,1.011150,False
+Brightness,1.2,1.200000,Authentic/A-D-08DIP-08F-SM.png,A-D-08DIP-08-SM,F,0,0,0,-0.936462,0.936462,False
+Brightness,1.2,1.200000,Authentic/A-D-16SOIC-06B-D.PNG,A-D-16SOIC-06-D,B,0,0,1,0.094884,-0.094884,True
+Brightness,1.2,1.200000,Authentic/A-D-16SOIC-06F-D.PNG,A-D-16SOIC-06-D,F,0,0,0,-0.034550,0.034550,False
+Brightness,1.2,1.200000,Authentic/A-D-64QFP-18B-SM.png,A-D-64QFP-18-SM,B,0,0,0,-0.794236,0.794236,False
+Brightness,1.2,1.200000,Authentic/A-D-64QFP-18F-SM.png,A-D-64QFP-18-SM,F,0,0,0,-0.667179,0.667179,False
+Brightness,1.2,1.200000,Authentic/A-D-64QFP-24B-D.png,A-D-64QFP-24-D,B,0,0,0,-0.215478,0.215478,False
+Brightness,1.2,1.200000,Authentic/A-D-64QFP-24F-D.png,A-D-64QFP-24-D,F,0,0,0,-0.232717,0.232717,False
+Brightness,1.2,1.200000,Authentic/A-D-64QFP-32B-D.png,A-D-64QFP-32-D,B,0,0,0,-0.677473,0.677473,False
+Brightness,1.2,1.200000,Authentic/A-D-64QFP-32F-D.png,A-D-64QFP-32-D,F,0,0,0,-0.845181,0.845181,False
+Brightness,1.2,1.200000,Counterfeit/C-E-16SOIC-08B-D.PNG,C-E-16SOIC-08-D,B,1,1,1,0.295146,0.295146,False
+Brightness,1.2,1.200000,Counterfeit/C-E-16SOIC-08F-D.PNG,C-E-16SOIC-08-D,F,1,1,1,0.383867,0.383867,False
+Brightness,1.2,1.200000,Counterfeit/C-O-08DIP-36B-D.png,C-O-08DIP-36-D,B,1,1,1,0.262077,0.262077,False
+Brightness,1.2,1.200000,Counterfeit/C-O-08DIP-36F-D.png,C-O-08DIP-36-D,F,1,1,1,1.077466,1.077466,False
+Brightness,1.2,1.200000,Counterfeit/C-O-08DIP-38B-D.png,C-O-08DIP-38-D,B,1,1,1,0.191898,0.191898,False
+Brightness,1.2,1.200000,Counterfeit/C-O-08DIP-38F-D.png,C-O-08DIP-38-D,F,1,1,1,0.810076,0.810076,False
+Brightness,1.2,1.200000,Counterfeit/C-T-28SOP-05B-SM.png,C-T-28SOP-05-SM,B,1,0,0,-0.317054,-0.317054,False
+Brightness,1.2,1.200000,Counterfeit/C-T-28SOP-05F-SM.png,C-T-28SOP-05-SM,F,1,1,1,0.418001,0.418001,False
+Brightness,1.2,1.200000,Counterfeit/C-T-64QFP-12B-SM.png,C-T-64QFP-12-SM,B,1,0,0,-0.002825,-0.002825,False
+Brightness,1.2,1.200000,Counterfeit/C-T-64QFP-12F-SM.png,C-T-64QFP-12-SM,F,1,1,1,0.373943,0.373943,False
+Brightness,1.4,1.400000,Authentic/A-D-08DIP-01B-SM.png,A-D-08DIP-01-SM,B,0,0,0,-1.067792,1.067792,False
+Brightness,1.4,1.400000,Authentic/A-D-08DIP-01F-SM.png,A-D-08DIP-01-SM,F,0,0,0,-0.462954,0.462954,False
+Brightness,1.4,1.400000,Authentic/A-D-08DIP-04B-SM.png,A-D-08DIP-04-SM,B,0,0,0,-0.605897,0.605897,False
+Brightness,1.4,1.400000,Authentic/A-D-08DIP-04F-SM.png,A-D-08DIP-04-SM,F,0,0,0,-0.736505,0.736505,False
+Brightness,1.4,1.400000,Authentic/A-D-08DIP-08B-SM.png,A-D-08DIP-08-SM,B,0,0,0,-0.917743,0.917743,False
+Brightness,1.4,1.400000,Authentic/A-D-08DIP-08F-SM.png,A-D-08DIP-08-SM,F,0,0,0,-0.513646,0.513646,False
+Brightness,1.4,1.400000,Authentic/A-D-16SOIC-06B-D.PNG,A-D-16SOIC-06-D,B,0,0,1,0.296276,-0.296276,True
+Brightness,1.4,1.400000,Authentic/A-D-16SOIC-06F-D.PNG,A-D-16SOIC-06-D,F,0,0,0,-0.231465,0.231465,False
+Brightness,1.4,1.400000,Authentic/A-D-64QFP-18B-SM.png,A-D-64QFP-18-SM,B,0,0,0,-0.736591,0.736591,False
+Brightness,1.4,1.400000,Authentic/A-D-64QFP-18F-SM.png,A-D-64QFP-18-SM,F,0,0,0,-0.379999,0.379999,False
+Brightness,1.4,1.400000,Authentic/A-D-64QFP-24B-D.png,A-D-64QFP-24-D,B,0,0,0,-0.007445,0.007445,False
+Brightness,1.4,1.400000,Authentic/A-D-64QFP-24F-D.png,A-D-64QFP-24-D,F,0,0,0,-0.029439,0.029439,False
+Brightness,1.4,1.400000,Authentic/A-D-64QFP-32B-D.png,A-D-64QFP-32-D,B,0,0,0,-0.142418,0.142418,False
+Brightness,1.4,1.400000,Authentic/A-D-64QFP-32F-D.png,A-D-64QFP-32-D,F,0,0,0,-0.266050,0.266050,False
+Brightness,1.4,1.400000,Counterfeit/C-E-16SOIC-08B-D.PNG,C-E-16SOIC-08-D,B,1,1,1,0.315913,0.315913,False
+Brightness,1.4,1.400000,Counterfeit/C-E-16SOIC-08F-D.PNG,C-E-16SOIC-08-D,F,1,1,1,0.466256,0.466256,False
+Brightness,1.4,1.400000,Counterfeit/C-O-08DIP-36B-D.png,C-O-08DIP-36-D,B,1,1,1,0.520295,0.520295,False
+Brightness,1.4,1.400000,Counterfeit/C-O-08DIP-36F-D.png,C-O-08DIP-36-D,F,1,1,1,0.902790,0.902790,False
+Brightness,1.4,1.400000,Counterfeit/C-O-08DIP-38B-D.png,C-O-08DIP-38-D,B,1,1,1,0.208625,0.208625,False
+Brightness,1.4,1.400000,Counterfeit/C-O-08DIP-38F-D.png,C-O-08DIP-38-D,F,1,1,1,0.779296,0.779296,False
+Brightness,1.4,1.400000,Counterfeit/C-T-28SOP-05B-SM.png,C-T-28SOP-05-SM,B,1,0,0,-0.232019,-0.232019,False
+Brightness,1.4,1.400000,Counterfeit/C-T-28SOP-05F-SM.png,C-T-28SOP-05-SM,F,1,1,1,0.495450,0.495450,False
+Brightness,1.4,1.400000,Counterfeit/C-T-64QFP-12B-SM.png,C-T-64QFP-12-SM,B,1,0,1,0.015798,0.015798,True
+Brightness,1.4,1.400000,Counterfeit/C-T-64QFP-12F-SM.png,C-T-64QFP-12-SM,F,1,1,1,0.308996,0.308996,False
+Brightness,1.6,1.600000,Authentic/A-D-08DIP-01B-SM.png,A-D-08DIP-01-SM,B,0,0,0,-0.898780,0.898780,False
+Brightness,1.6,1.600000,Authentic/A-D-08DIP-01F-SM.png,A-D-08DIP-01-SM,F,0,0,0,-0.353839,0.353839,False
+Brightness,1.6,1.600000,Authentic/A-D-08DIP-04B-SM.png,A-D-08DIP-04-SM,B,0,0,0,-0.551415,0.551415,False
+Brightness,1.6,1.600000,Authentic/A-D-08DIP-04F-SM.png,A-D-08DIP-04-SM,F,0,0,0,-0.415986,0.415986,False
+Brightness,1.6,1.600000,Authentic/A-D-08DIP-08B-SM.png,A-D-08DIP-08-SM,B,0,0,0,-0.788689,0.788689,False
+Brightness,1.6,1.600000,Authentic/A-D-08DIP-08F-SM.png,A-D-08DIP-08-SM,F,0,0,0,-0.209277,0.209277,False
+Brightness,1.6,1.600000,Authentic/A-D-16SOIC-06B-D.PNG,A-D-16SOIC-06-D,B,0,0,1,0.268287,-0.268287,True
+Brightness,1.6,1.600000,Authentic/A-D-16SOIC-06F-D.PNG,A-D-16SOIC-06-D,F,0,0,0,-0.061957,0.061957,False
+Brightness,1.6,1.600000,Authentic/A-D-64QFP-18B-SM.png,A-D-64QFP-18-SM,B,0,0,0,-0.896960,0.896960,False
+Brightness,1.6,1.600000,Authentic/A-D-64QFP-18F-SM.png,A-D-64QFP-18-SM,F,0,0,0,-0.109968,0.109968,False
+Brightness,1.6,1.600000,Authentic/A-D-64QFP-24B-D.png,A-D-64QFP-24-D,B,0,0,0,-0.066849,0.066849,False
+Brightness,1.6,1.600000,Authentic/A-D-64QFP-24F-D.png,A-D-64QFP-24-D,F,0,0,1,0.266503,-0.266503,True
+Brightness,1.6,1.600000,Authentic/A-D-64QFP-32B-D.png,A-D-64QFP-32-D,B,0,0,0,-0.091679,0.091679,False
+Brightness,1.6,1.600000,Authentic/A-D-64QFP-32F-D.png,A-D-64QFP-32-D,F,0,0,1,0.088488,-0.088488,True
+Brightness,1.6,1.600000,Counterfeit/C-E-16SOIC-08B-D.PNG,C-E-16SOIC-08-D,B,1,1,1,0.345680,0.345680,False
+Brightness,1.6,1.600000,Counterfeit/C-E-16SOIC-08F-D.PNG,C-E-16SOIC-08-D,F,1,1,1,0.499608,0.499608,False
+Brightness,1.6,1.600000,Counterfeit/C-O-08DIP-36B-D.png,C-O-08DIP-36-D,B,1,1,1,0.307661,0.307661,False
+Brightness,1.6,1.600000,Counterfeit/C-O-08DIP-36F-D.png,C-O-08DIP-36-D,F,1,1,1,0.775506,0.775506,False
+Brightness,1.6,1.600000,Counterfeit/C-O-08DIP-38B-D.png,C-O-08DIP-38-D,B,1,1,1,0.281674,0.281674,False
+Brightness,1.6,1.600000,Counterfeit/C-O-08DIP-38F-D.png,C-O-08DIP-38-D,F,1,1,1,0.736372,0.736372,False
+Brightness,1.6,1.600000,Counterfeit/C-T-28SOP-05B-SM.png,C-T-28SOP-05-SM,B,1,0,0,-0.170928,-0.170928,False
+Brightness,1.6,1.600000,Counterfeit/C-T-28SOP-05F-SM.png,C-T-28SOP-05-SM,F,1,1,1,0.471286,0.471286,False
+Brightness,1.6,1.600000,Counterfeit/C-T-64QFP-12B-SM.png,C-T-64QFP-12-SM,B,1,0,0,-0.071228,-0.071228,False
+Brightness,1.6,1.600000,Counterfeit/C-T-64QFP-12F-SM.png,C-T-64QFP-12-SM,F,1,1,1,0.256115,0.256115,False
+Resolution,240 px,240.000000,Authentic/A-D-08DIP-01B-SM.png,A-D-08DIP-01-SM,B,0,0,0,-0.563345,0.563345,False
+Resolution,240 px,240.000000,Authentic/A-D-08DIP-01F-SM.png,A-D-08DIP-01-SM,F,0,0,0,-0.506871,0.506871,False
+Resolution,240 px,240.000000,Authentic/A-D-08DIP-04B-SM.png,A-D-08DIP-04-SM,B,0,0,0,-0.420553,0.420553,False
+Resolution,240 px,240.000000,Authentic/A-D-08DIP-04F-SM.png,A-D-08DIP-04-SM,F,0,0,0,-0.848522,0.848522,False
+Resolution,240 px,240.000000,Authentic/A-D-08DIP-08B-SM.png,A-D-08DIP-08-SM,B,0,0,0,-1.093976,1.093976,False
+Resolution,240 px,240.000000,Authentic/A-D-08DIP-08F-SM.png,A-D-08DIP-08-SM,F,0,0,0,-0.660769,0.660769,False
+Resolution,240 px,240.000000,Authentic/A-D-16SOIC-06B-D.PNG,A-D-16SOIC-06-D,B,0,0,0,-0.476874,0.476874,False
+Resolution,240 px,240.000000,Authentic/A-D-16SOIC-06F-D.PNG,A-D-16SOIC-06-D,F,0,0,0,-0.436476,0.436476,False
+Resolution,240 px,240.000000,Authentic/A-D-64QFP-18B-SM.png,A-D-64QFP-18-SM,B,0,0,0,-0.922168,0.922168,False
+Resolution,240 px,240.000000,Authentic/A-D-64QFP-18F-SM.png,A-D-64QFP-18-SM,F,0,0,0,-0.671985,0.671985,False
+Resolution,240 px,240.000000,Authentic/A-D-64QFP-24B-D.png,A-D-64QFP-24-D,B,0,0,0,-0.156038,0.156038,False
+Resolution,240 px,240.000000,Authentic/A-D-64QFP-24F-D.png,A-D-64QFP-24-D,F,0,0,0,-0.678440,0.678440,False
+Resolution,240 px,240.000000,Authentic/A-D-64QFP-32B-D.png,A-D-64QFP-32-D,B,0,0,0,-0.619484,0.619484,False
+Resolution,240 px,240.000000,Authentic/A-D-64QFP-32F-D.png,A-D-64QFP-32-D,F,0,0,0,-1.154027,1.154027,False
+Resolution,240 px,240.000000,Counterfeit/C-E-16SOIC-08B-D.PNG,C-E-16SOIC-08-D,B,1,1,1,0.704442,0.704442,False
+Resolution,240 px,240.000000,Counterfeit/C-E-16SOIC-08F-D.PNG,C-E-16SOIC-08-D,F,1,1,1,0.965382,0.965382,False
+Resolution,240 px,240.000000,Counterfeit/C-O-08DIP-36B-D.png,C-O-08DIP-36-D,B,1,1,1,0.483038,0.483038,False
+Resolution,240 px,240.000000,Counterfeit/C-O-08DIP-36F-D.png,C-O-08DIP-36-D,F,1,1,1,0.678373,0.678373,False
+Resolution,240 px,240.000000,Counterfeit/C-O-08DIP-38B-D.png,C-O-08DIP-38-D,B,1,1,1,0.292567,0.292567,False
+Resolution,240 px,240.000000,Counterfeit/C-O-08DIP-38F-D.png,C-O-08DIP-38-D,F,1,1,1,0.834313,0.834313,False
+Resolution,240 px,240.000000,Counterfeit/C-T-28SOP-05B-SM.png,C-T-28SOP-05-SM,B,1,0,1,0.053651,0.053651,True
+Resolution,240 px,240.000000,Counterfeit/C-T-28SOP-05F-SM.png,C-T-28SOP-05-SM,F,1,1,1,0.335489,0.335489,False
+Resolution,240 px,240.000000,Counterfeit/C-T-64QFP-12B-SM.png,C-T-64QFP-12-SM,B,1,0,0,-0.026750,-0.026750,False
+Resolution,240 px,240.000000,Counterfeit/C-T-64QFP-12F-SM.png,C-T-64QFP-12-SM,F,1,1,1,0.628102,0.628102,False
+Resolution,120 px,120.000000,Authentic/A-D-08DIP-01B-SM.png,A-D-08DIP-01-SM,B,0,0,0,-0.016839,0.016839,False
+Resolution,120 px,120.000000,Authentic/A-D-08DIP-01F-SM.png,A-D-08DIP-01-SM,F,0,0,0,-0.064268,0.064268,False
+Resolution,120 px,120.000000,Authentic/A-D-08DIP-04B-SM.png,A-D-08DIP-04-SM,B,0,0,0,-0.061790,0.061790,False
+Resolution,120 px,120.000000,Authentic/A-D-08DIP-04F-SM.png,A-D-08DIP-04-SM,F,0,0,0,-0.331427,0.331427,False
+Resolution,120 px,120.000000,Authentic/A-D-08DIP-08B-SM.png,A-D-08DIP-08-SM,B,0,0,0,-0.540523,0.540523,False
+Resolution,120 px,120.000000,Authentic/A-D-08DIP-08F-SM.png,A-D-08DIP-08-SM,F,0,0,0,-0.123723,0.123723,False
+Resolution,120 px,120.000000,Authentic/A-D-16SOIC-06B-D.PNG,A-D-16SOIC-06-D,B,0,0,0,-0.048343,0.048343,False
+Resolution,120 px,120.000000,Authentic/A-D-16SOIC-06F-D.PNG,A-D-16SOIC-06-D,F,0,0,0,-0.062935,0.062935,False
+Resolution,120 px,120.000000,Authentic/A-D-64QFP-18B-SM.png,A-D-64QFP-18-SM,B,0,0,0,-0.620991,0.620991,False
+Resolution,120 px,120.000000,Authentic/A-D-64QFP-18F-SM.png,A-D-64QFP-18-SM,F,0,0,0,-0.621644,0.621644,False
+Resolution,120 px,120.000000,Authentic/A-D-64QFP-24B-D.png,A-D-64QFP-24-D,B,0,0,1,0.344636,-0.344636,True
+Resolution,120 px,120.000000,Authentic/A-D-64QFP-24F-D.png,A-D-64QFP-24-D,F,0,0,0,-0.090805,0.090805,False
+Resolution,120 px,120.000000,Authentic/A-D-64QFP-32B-D.png,A-D-64QFP-32-D,B,0,0,1,0.126980,-0.126980,True
+Resolution,120 px,120.000000,Authentic/A-D-64QFP-32F-D.png,A-D-64QFP-32-D,F,0,0,0,-0.039162,0.039162,False
+Resolution,120 px,120.000000,Counterfeit/C-E-16SOIC-08B-D.PNG,C-E-16SOIC-08-D,B,1,1,1,0.284932,0.284932,False
+Resolution,120 px,120.000000,Counterfeit/C-E-16SOIC-08F-D.PNG,C-E-16SOIC-08-D,F,1,1,1,0.819737,0.819737,False
+Resolution,120 px,120.000000,Counterfeit/C-O-08DIP-36B-D.png,C-O-08DIP-36-D,B,1,1,1,0.741084,0.741084,False
+Resolution,120 px,120.000000,Counterfeit/C-O-08DIP-36F-D.png,C-O-08DIP-36-D,F,1,1,1,0.946312,0.946312,False
+Resolution,120 px,120.000000,Counterfeit/C-O-08DIP-38B-D.png,C-O-08DIP-38-D,B,1,1,1,0.403957,0.403957,False
+Resolution,120 px,120.000000,Counterfeit/C-O-08DIP-38F-D.png,C-O-08DIP-38-D,F,1,1,1,0.703896,0.703896,False
+Resolution,120 px,120.000000,Counterfeit/C-T-28SOP-05B-SM.png,C-T-28SOP-05-SM,B,1,0,1,0.596824,0.596824,True
+Resolution,120 px,120.000000,Counterfeit/C-T-28SOP-05F-SM.png,C-T-28SOP-05-SM,F,1,1,1,0.646895,0.646895,False
+Resolution,120 px,120.000000,Counterfeit/C-T-64QFP-12B-SM.png,C-T-64QFP-12-SM,B,1,0,1,0.198943,0.198943,True
+Resolution,120 px,120.000000,Counterfeit/C-T-64QFP-12F-SM.png,C-T-64QFP-12-SM,F,1,1,1,0.841786,0.841786,False
+Resolution,60 px,60.000000,Authentic/A-D-08DIP-01B-SM.png,A-D-08DIP-01-SM,B,0,0,1,0.620414,-0.620414,True
+Resolution,60 px,60.000000,Authentic/A-D-08DIP-01F-SM.png,A-D-08DIP-01-SM,F,0,0,1,0.134115,-0.134115,True
+Resolution,60 px,60.000000,Authentic/A-D-08DIP-04B-SM.png,A-D-08DIP-04-SM,B,0,0,1,0.426928,-0.426928,True
+Resolution,60 px,60.000000,Authentic/A-D-08DIP-04F-SM.png,A-D-08DIP-04-SM,F,0,0,1,0.019853,-0.019853,True
+Resolution,60 px,60.000000,Authentic/A-D-08DIP-08B-SM.png,A-D-08DIP-08-SM,B,0,0,1,0.421240,-0.421240,True
+Resolution,60 px,60.000000,Authentic/A-D-08DIP-08F-SM.png,A-D-08DIP-08-SM,F,0,0,1,0.591949,-0.591949,True
+Resolution,60 px,60.000000,Authentic/A-D-16SOIC-06B-D.PNG,A-D-16SOIC-06-D,B,0,0,1,0.990969,-0.990969,True
+Resolution,60 px,60.000000,Authentic/A-D-16SOIC-06F-D.PNG,A-D-16SOIC-06-D,F,0,0,1,0.931936,-0.931936,True
+Resolution,60 px,60.000000,Authentic/A-D-64QFP-18B-SM.png,A-D-64QFP-18-SM,B,0,0,1,0.107563,-0.107563,True
+Resolution,60 px,60.000000,Authentic/A-D-64QFP-18F-SM.png,A-D-64QFP-18-SM,F,0,0,1,0.275390,-0.275390,True
+Resolution,60 px,60.000000,Authentic/A-D-64QFP-24B-D.png,A-D-64QFP-24-D,B,0,0,1,0.701740,-0.701740,True
+Resolution,60 px,60.000000,Authentic/A-D-64QFP-24F-D.png,A-D-64QFP-24-D,F,0,0,1,0.595544,-0.595544,True
+Resolution,60 px,60.000000,Authentic/A-D-64QFP-32B-D.png,A-D-64QFP-32-D,B,0,0,1,0.784663,-0.784663,True
+Resolution,60 px,60.000000,Authentic/A-D-64QFP-32F-D.png,A-D-64QFP-32-D,F,0,0,1,0.565745,-0.565745,True
+Resolution,60 px,60.000000,Counterfeit/C-E-16SOIC-08B-D.PNG,C-E-16SOIC-08-D,B,1,1,1,0.947234,0.947234,False
+Resolution,60 px,60.000000,Counterfeit/C-E-16SOIC-08F-D.PNG,C-E-16SOIC-08-D,F,1,1,1,0.850844,0.850844,False
+Resolution,60 px,60.000000,Counterfeit/C-O-08DIP-36B-D.png,C-O-08DIP-36-D,B,1,1,1,1.066586,1.066586,False
+Resolution,60 px,60.000000,Counterfeit/C-O-08DIP-36F-D.png,C-O-08DIP-36-D,F,1,1,1,0.812694,0.812694,False
+Resolution,60 px,60.000000,Counterfeit/C-O-08DIP-38B-D.png,C-O-08DIP-38-D,B,1,1,1,0.775414,0.775414,False
+Resolution,60 px,60.000000,Counterfeit/C-O-08DIP-38F-D.png,C-O-08DIP-38-D,F,1,1,1,0.824031,0.824031,False
+Resolution,60 px,60.000000,Counterfeit/C-T-28SOP-05B-SM.png,C-T-28SOP-05-SM,B,1,0,1,0.698645,0.698645,True
+Resolution,60 px,60.000000,Counterfeit/C-T-28SOP-05F-SM.png,C-T-28SOP-05-SM,F,1,1,1,0.823178,0.823178,False
+Resolution,60 px,60.000000,Counterfeit/C-T-64QFP-12B-SM.png,C-T-64QFP-12-SM,B,1,0,1,0.556400,0.556400,True
+Resolution,60 px,60.000000,Counterfeit/C-T-64QFP-12F-SM.png,C-T-64QFP-12-SM,F,1,1,1,0.808144,0.808144,False
+Resolution,30 px,30.000000,Authentic/A-D-08DIP-01B-SM.png,A-D-08DIP-01-SM,B,0,0,1,0.870363,-0.870363,True
+Resolution,30 px,30.000000,Authentic/A-D-08DIP-01F-SM.png,A-D-08DIP-01-SM,F,0,0,1,0.615947,-0.615947,True
+Resolution,30 px,30.000000,Authentic/A-D-08DIP-04B-SM.png,A-D-08DIP-04-SM,B,0,0,1,0.840868,-0.840868,True
+Resolution,30 px,30.000000,Authentic/A-D-08DIP-04F-SM.png,A-D-08DIP-04-SM,F,0,0,1,0.774703,-0.774703,True
+Resolution,30 px,30.000000,Authentic/A-D-08DIP-08B-SM.png,A-D-08DIP-08-SM,B,0,0,1,0.728910,-0.728910,True
+Resolution,30 px,30.000000,Authentic/A-D-08DIP-08F-SM.png,A-D-08DIP-08-SM,F,0,0,1,0.725274,-0.725274,True
+Resolution,30 px,30.000000,Authentic/A-D-16SOIC-06B-D.PNG,A-D-16SOIC-06-D,B,0,0,1,0.869144,-0.869144,True
+Resolution,30 px,30.000000,Authentic/A-D-16SOIC-06F-D.PNG,A-D-16SOIC-06-D,F,0,0,1,1.025821,-1.025821,True
+Resolution,30 px,30.000000,Authentic/A-D-64QFP-18B-SM.png,A-D-64QFP-18-SM,B,0,0,1,0.684940,-0.684940,True
+Resolution,30 px,30.000000,Authentic/A-D-64QFP-18F-SM.png,A-D-64QFP-18-SM,F,0,0,1,0.710522,-0.710522,True
+Resolution,30 px,30.000000,Authentic/A-D-64QFP-24B-D.png,A-D-64QFP-24-D,B,0,0,1,1.057437,-1.057437,True
+Resolution,30 px,30.000000,Authentic/A-D-64QFP-24F-D.png,A-D-64QFP-24-D,F,0,0,1,0.963691,-0.963691,True
+Resolution,30 px,30.000000,Authentic/A-D-64QFP-32B-D.png,A-D-64QFP-32-D,B,0,0,1,1.008246,-1.008246,True
+Resolution,30 px,30.000000,Authentic/A-D-64QFP-32F-D.png,A-D-64QFP-32-D,F,0,0,1,0.933439,-0.933439,True
+Resolution,30 px,30.000000,Counterfeit/C-E-16SOIC-08B-D.PNG,C-E-16SOIC-08-D,B,1,1,1,0.983915,0.983915,False
+Resolution,30 px,30.000000,Counterfeit/C-E-16SOIC-08F-D.PNG,C-E-16SOIC-08-D,F,1,1,1,0.947716,0.947716,False
+Resolution,30 px,30.000000,Counterfeit/C-O-08DIP-36B-D.png,C-O-08DIP-36-D,B,1,1,1,1.120430,1.120430,False
+Resolution,30 px,30.000000,Counterfeit/C-O-08DIP-36F-D.png,C-O-08DIP-36-D,F,1,1,1,1.136776,1.136776,False
+Resolution,30 px,30.000000,Counterfeit/C-O-08DIP-38B-D.png,C-O-08DIP-38-D,B,1,1,1,0.738380,0.738380,False
+Resolution,30 px,30.000000,Counterfeit/C-O-08DIP-38F-D.png,C-O-08DIP-38-D,F,1,1,1,1.144964,1.144964,False
+Resolution,30 px,30.000000,Counterfeit/C-T-28SOP-05B-SM.png,C-T-28SOP-05-SM,B,1,0,1,0.456421,0.456421,True
+Resolution,30 px,30.000000,Counterfeit/C-T-28SOP-05F-SM.png,C-T-28SOP-05-SM,F,1,1,1,0.819128,0.819128,False
+Resolution,30 px,30.000000,Counterfeit/C-T-64QFP-12B-SM.png,C-T-64QFP-12-SM,B,1,0,1,0.828111,0.828111,True
+Resolution,30 px,30.000000,Counterfeit/C-T-64QFP-12F-SM.png,C-T-64QFP-12-SM,F,1,1,1,0.928997,0.928997,False
+Orientation,5°,1.000000,Authentic/A-D-08DIP-01B-SM.png,A-D-08DIP-01-SM,B,0,0,0,-0.707220,0.707220,False
+Orientation,5°,1.000000,Authentic/A-D-08DIP-01F-SM.png,A-D-08DIP-01-SM,F,0,0,0,-0.775554,0.775554,False
+Orientation,5°,1.000000,Authentic/A-D-08DIP-04B-SM.png,A-D-08DIP-04-SM,B,0,0,0,-0.437048,0.437048,False
+Orientation,5°,1.000000,Authentic/A-D-08DIP-04F-SM.png,A-D-08DIP-04-SM,F,0,0,0,-1.003783,1.003783,False
+Orientation,5°,1.000000,Authentic/A-D-08DIP-08B-SM.png,A-D-08DIP-08-SM,B,0,0,0,-1.145761,1.145761,False
+Orientation,5°,1.000000,Authentic/A-D-08DIP-08F-SM.png,A-D-08DIP-08-SM,F,0,0,0,-0.952035,0.952035,False
+Orientation,5°,1.000000,Authentic/A-D-16SOIC-06B-D.PNG,A-D-16SOIC-06-D,B,0,0,1,0.048073,-0.048073,True
+Orientation,5°,1.000000,Authentic/A-D-16SOIC-06F-D.PNG,A-D-16SOIC-06-D,F,0,0,0,-0.242444,0.242444,False
+Orientation,5°,1.000000,Authentic/A-D-64QFP-18B-SM.png,A-D-64QFP-18-SM,B,0,0,0,-0.631979,0.631979,False
+Orientation,5°,1.000000,Authentic/A-D-64QFP-18F-SM.png,A-D-64QFP-18-SM,F,0,0,0,-0.375113,0.375113,False
+Orientation,5°,1.000000,Authentic/A-D-64QFP-24B-D.png,A-D-64QFP-24-D,B,0,0,0,-0.609033,0.609033,False
+Orientation,5°,1.000000,Authentic/A-D-64QFP-24F-D.png,A-D-64QFP-24-D,F,0,0,0,-0.997623,0.997623,False
+Orientation,5°,1.000000,Authentic/A-D-64QFP-32B-D.png,A-D-64QFP-32-D,B,0,0,0,-0.963632,0.963632,False
+Orientation,5°,1.000000,Authentic/A-D-64QFP-32F-D.png,A-D-64QFP-32-D,F,0,0,0,-1.048712,1.048712,False
+Orientation,5°,1.000000,Counterfeit/C-E-16SOIC-08B-D.PNG,C-E-16SOIC-08-D,B,1,1,1,0.927744,0.927744,False
+Orientation,5°,1.000000,Counterfeit/C-E-16SOIC-08F-D.PNG,C-E-16SOIC-08-D,F,1,1,1,0.674386,0.674386,False
+Orientation,5°,1.000000,Counterfeit/C-O-08DIP-36B-D.png,C-O-08DIP-36-D,B,1,1,1,0.453453,0.453453,False
+Orientation,5°,1.000000,Counterfeit/C-O-08DIP-36F-D.png,C-O-08DIP-36-D,F,1,1,1,1.270615,1.270615,False
+Orientation,5°,1.000000,Counterfeit/C-O-08DIP-38B-D.png,C-O-08DIP-38-D,B,1,1,1,0.056636,0.056636,False
+Orientation,5°,1.000000,Counterfeit/C-O-08DIP-38F-D.png,C-O-08DIP-38-D,F,1,1,1,1.064125,1.064125,False
+Orientation,5°,1.000000,Counterfeit/C-T-28SOP-05B-SM.png,C-T-28SOP-05-SM,B,1,0,0,-0.292297,-0.292297,False
+Orientation,5°,1.000000,Counterfeit/C-T-28SOP-05F-SM.png,C-T-28SOP-05-SM,F,1,1,1,0.429117,0.429117,False
+Orientation,5°,1.000000,Counterfeit/C-T-64QFP-12B-SM.png,C-T-64QFP-12-SM,B,1,0,1,0.136369,0.136369,True
+Orientation,5°,1.000000,Counterfeit/C-T-64QFP-12F-SM.png,C-T-64QFP-12-SM,F,1,1,1,0.494107,0.494107,False
+Orientation,15°,2.000000,Authentic/A-D-08DIP-01B-SM.png,A-D-08DIP-01-SM,B,0,0,0,-0.696624,0.696624,False
+Orientation,15°,2.000000,Authentic/A-D-08DIP-01F-SM.png,A-D-08DIP-01-SM,F,0,0,0,-0.646091,0.646091,False
+Orientation,15°,2.000000,Authentic/A-D-08DIP-04B-SM.png,A-D-08DIP-04-SM,B,0,0,0,-0.470322,0.470322,False
+Orientation,15°,2.000000,Authentic/A-D-08DIP-04F-SM.png,A-D-08DIP-04-SM,F,0,0,0,-0.730982,0.730982,False
+Orientation,15°,2.000000,Authentic/A-D-08DIP-08B-SM.png,A-D-08DIP-08-SM,B,0,0,0,-0.779867,0.779867,False
+Orientation,15°,2.000000,Authentic/A-D-08DIP-08F-SM.png,A-D-08DIP-08-SM,F,0,0,0,-0.711561,0.711561,False
+Orientation,15°,2.000000,Authentic/A-D-16SOIC-06B-D.PNG,A-D-16SOIC-06-D,B,0,0,1,0.103955,-0.103955,True
+Orientation,15°,2.000000,Authentic/A-D-16SOIC-06F-D.PNG,A-D-16SOIC-06-D,F,0,0,0,-0.049705,0.049705,False
+Orientation,15°,2.000000,Authentic/A-D-64QFP-18B-SM.png,A-D-64QFP-18-SM,B,0,0,0,-0.167535,0.167535,False
+Orientation,15°,2.000000,Authentic/A-D-64QFP-18F-SM.png,A-D-64QFP-18-SM,F,0,0,1,0.099616,-0.099616,True
+Orientation,15°,2.000000,Authentic/A-D-64QFP-24B-D.png,A-D-64QFP-24-D,B,0,0,0,-0.667620,0.667620,False
+Orientation,15°,2.000000,Authentic/A-D-64QFP-24F-D.png,A-D-64QFP-24-D,F,0,0,0,-0.134205,0.134205,False
+Orientation,15°,2.000000,Authentic/A-D-64QFP-32B-D.png,A-D-64QFP-32-D,B,0,0,0,-0.910154,0.910154,False
+Orientation,15°,2.000000,Authentic/A-D-64QFP-32F-D.png,A-D-64QFP-32-D,F,0,0,0,-0.508869,0.508869,False
+Orientation,15°,2.000000,Counterfeit/C-E-16SOIC-08B-D.PNG,C-E-16SOIC-08-D,B,1,1,1,0.806219,0.806219,False
+Orientation,15°,2.000000,Counterfeit/C-E-16SOIC-08F-D.PNG,C-E-16SOIC-08-D,F,1,1,1,0.357897,0.357897,False
+Orientation,15°,2.000000,Counterfeit/C-O-08DIP-36B-D.png,C-O-08DIP-36-D,B,1,1,1,1.009719,1.009719,False
+Orientation,15°,2.000000,Counterfeit/C-O-08DIP-36F-D.png,C-O-08DIP-36-D,F,1,1,1,1.189676,1.189676,False
+Orientation,15°,2.000000,Counterfeit/C-O-08DIP-38B-D.png,C-O-08DIP-38-D,B,1,1,1,0.381220,0.381220,False
+Orientation,15°,2.000000,Counterfeit/C-O-08DIP-38F-D.png,C-O-08DIP-38-D,F,1,1,1,0.977214,0.977214,False
+Orientation,15°,2.000000,Counterfeit/C-T-28SOP-05B-SM.png,C-T-28SOP-05-SM,B,1,0,0,-0.273760,-0.273760,False
+Orientation,15°,2.000000,Counterfeit/C-T-28SOP-05F-SM.png,C-T-28SOP-05-SM,F,1,1,1,0.003676,0.003676,False
+Orientation,15°,2.000000,Counterfeit/C-T-64QFP-12B-SM.png,C-T-64QFP-12-SM,B,1,0,1,0.250476,0.250476,True
+Orientation,15°,2.000000,Counterfeit/C-T-64QFP-12F-SM.png,C-T-64QFP-12-SM,F,1,1,1,0.708485,0.708485,False
+Orientation,180°,3.000000,Authentic/A-D-08DIP-01B-SM.png,A-D-08DIP-01-SM,B,0,0,0,-0.792634,0.792634,False
+Orientation,180°,3.000000,Authentic/A-D-08DIP-01F-SM.png,A-D-08DIP-01-SM,F,0,0,0,-1.006203,1.006203,False
+Orientation,180°,3.000000,Authentic/A-D-08DIP-04B-SM.png,A-D-08DIP-04-SM,B,0,0,0,-0.729658,0.729658,False
+Orientation,180°,3.000000,Authentic/A-D-08DIP-04F-SM.png,A-D-08DIP-04-SM,F,0,0,0,-1.094743,1.094743,False
+Orientation,180°,3.000000,Authentic/A-D-08DIP-08B-SM.png,A-D-08DIP-08-SM,B,0,0,0,-1.051484,1.051484,False
+Orientation,180°,3.000000,Authentic/A-D-08DIP-08F-SM.png,A-D-08DIP-08-SM,F,0,0,0,-0.915534,0.915534,False
+Orientation,180°,3.000000,Authentic/A-D-16SOIC-06B-D.PNG,A-D-16SOIC-06-D,B,0,0,0,-0.006804,0.006804,False
+Orientation,180°,3.000000,Authentic/A-D-16SOIC-06F-D.PNG,A-D-16SOIC-06-D,F,0,0,0,-0.170063,0.170063,False
+Orientation,180°,3.000000,Authentic/A-D-64QFP-18B-SM.png,A-D-64QFP-18-SM,B,0,0,0,-0.752801,0.752801,False
+Orientation,180°,3.000000,Authentic/A-D-64QFP-18F-SM.png,A-D-64QFP-18-SM,F,0,0,0,-0.378325,0.378325,False
+Orientation,180°,3.000000,Authentic/A-D-64QFP-24B-D.png,A-D-64QFP-24-D,B,0,0,0,-0.682262,0.682262,False
+Orientation,180°,3.000000,Authentic/A-D-64QFP-24F-D.png,A-D-64QFP-24-D,F,0,0,0,-0.380600,0.380600,False
+Orientation,180°,3.000000,Authentic/A-D-64QFP-32B-D.png,A-D-64QFP-32-D,B,0,0,0,-1.136945,1.136945,False
+Orientation,180°,3.000000,Authentic/A-D-64QFP-32F-D.png,A-D-64QFP-32-D,F,0,0,0,-0.604265,0.604265,False
+Orientation,180°,3.000000,Counterfeit/C-E-16SOIC-08B-D.PNG,C-E-16SOIC-08-D,B,1,1,1,0.510700,0.510700,False
+Orientation,180°,3.000000,Counterfeit/C-E-16SOIC-08F-D.PNG,C-E-16SOIC-08-D,F,1,1,1,0.124645,0.124645,False
+Orientation,180°,3.000000,Counterfeit/C-O-08DIP-36B-D.png,C-O-08DIP-36-D,B,1,1,1,0.261391,0.261391,False
+Orientation,180°,3.000000,Counterfeit/C-O-08DIP-36F-D.png,C-O-08DIP-36-D,F,1,1,1,1.210242,1.210242,False
+Orientation,180°,3.000000,Counterfeit/C-O-08DIP-38B-D.png,C-O-08DIP-38-D,B,1,1,1,0.035337,0.035337,False
+Orientation,180°,3.000000,Counterfeit/C-O-08DIP-38F-D.png,C-O-08DIP-38-D,F,1,1,1,0.443163,0.443163,False
+Orientation,180°,3.000000,Counterfeit/C-T-28SOP-05B-SM.png,C-T-28SOP-05-SM,B,1,0,0,-0.376365,-0.376365,False
+Orientation,180°,3.000000,Counterfeit/C-T-28SOP-05F-SM.png,C-T-28SOP-05-SM,F,1,1,1,0.433781,0.433781,False
+Orientation,180°,3.000000,Counterfeit/C-T-64QFP-12B-SM.png,C-T-64QFP-12-SM,B,1,0,1,0.540292,0.540292,True
+Orientation,180°,3.000000,Counterfeit/C-T-64QFP-12F-SM.png,C-T-64QFP-12-SM,F,1,1,1,0.635209,0.635209,False
+Orientation,flip,4.000000,Authentic/A-D-08DIP-01B-SM.png,A-D-08DIP-01-SM,B,0,0,0,-0.840060,0.840060,False
+Orientation,flip,4.000000,Authentic/A-D-08DIP-01F-SM.png,A-D-08DIP-01-SM,F,0,0,0,-0.755589,0.755589,False
+Orientation,flip,4.000000,Authentic/A-D-08DIP-04B-SM.png,A-D-08DIP-04-SM,B,0,0,0,-0.736104,0.736104,False
+Orientation,flip,4.000000,Authentic/A-D-08DIP-04F-SM.png,A-D-08DIP-04-SM,F,0,0,0,-1.208981,1.208981,False
+Orientation,flip,4.000000,Authentic/A-D-08DIP-08B-SM.png,A-D-08DIP-08-SM,B,0,0,0,-1.217220,1.217220,False
+Orientation,flip,4.000000,Authentic/A-D-08DIP-08F-SM.png,A-D-08DIP-08-SM,F,0,0,0,-0.873666,0.873666,False
+Orientation,flip,4.000000,Authentic/A-D-16SOIC-06B-D.PNG,A-D-16SOIC-06-D,B,0,0,0,-0.164130,0.164130,False
+Orientation,flip,4.000000,Authentic/A-D-16SOIC-06F-D.PNG,A-D-16SOIC-06-D,F,0,0,0,-0.550401,0.550401,False
+Orientation,flip,4.000000,Authentic/A-D-64QFP-18B-SM.png,A-D-64QFP-18-SM,B,0,0,0,-0.835347,0.835347,False
+Orientation,flip,4.000000,Authentic/A-D-64QFP-18F-SM.png,A-D-64QFP-18-SM,F,0,0,0,-0.533261,0.533261,False
+Orientation,flip,4.000000,Authentic/A-D-64QFP-24B-D.png,A-D-64QFP-24-D,B,0,0,0,-0.763954,0.763954,False
+Orientation,flip,4.000000,Authentic/A-D-64QFP-24F-D.png,A-D-64QFP-24-D,F,0,0,0,-1.153026,1.153026,False
+Orientation,flip,4.000000,Authentic/A-D-64QFP-32B-D.png,A-D-64QFP-32-D,B,0,0,0,-1.021619,1.021619,False
+Orientation,flip,4.000000,Authentic/A-D-64QFP-32F-D.png,A-D-64QFP-32-D,F,0,0,0,-1.135136,1.135136,False
+Orientation,flip,4.000000,Counterfeit/C-E-16SOIC-08B-D.PNG,C-E-16SOIC-08-D,B,1,1,1,0.697177,0.697177,False
+Orientation,flip,4.000000,Counterfeit/C-E-16SOIC-08F-D.PNG,C-E-16SOIC-08-D,F,1,1,1,0.733164,0.733164,False
+Orientation,flip,4.000000,Counterfeit/C-O-08DIP-36B-D.png,C-O-08DIP-36-D,B,1,1,1,0.492748,0.492748,False
+Orientation,flip,4.000000,Counterfeit/C-O-08DIP-36F-D.png,C-O-08DIP-36-D,F,1,1,1,0.879878,0.879878,False
+Orientation,flip,4.000000,Counterfeit/C-O-08DIP-38B-D.png,C-O-08DIP-38-D,B,1,1,1,0.285273,0.285273,False
+Orientation,flip,4.000000,Counterfeit/C-O-08DIP-38F-D.png,C-O-08DIP-38-D,F,1,1,1,0.684992,0.684992,False
+Orientation,flip,4.000000,Counterfeit/C-T-28SOP-05B-SM.png,C-T-28SOP-05-SM,B,1,0,0,-0.288474,-0.288474,False
+Orientation,flip,4.000000,Counterfeit/C-T-28SOP-05F-SM.png,C-T-28SOP-05-SM,F,1,1,1,0.552387,0.552387,False
+Orientation,flip,4.000000,Counterfeit/C-T-64QFP-12B-SM.png,C-T-64QFP-12-SM,B,1,0,1,0.071672,0.071672,True
+Orientation,flip,4.000000,Counterfeit/C-T-64QFP-12F-SM.png,C-T-64QFP-12-SM,F,1,1,1,0.446894,0.446894,False

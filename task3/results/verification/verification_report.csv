@@ -1,0 +1,309 @@
+condition,check,passed,expected,actual
+reference,predict_paths matches Task 2 recorded predictions,True,,
+Brightness 1.0,label == (decision_value > 0),True,,
+Brightness 1.0,accuracy,True,0.916667,0.916667
+Brightness 1.0,recall,True,0.800000,0.8
+Brightness 1.0,f1,True,0.888889,0.888889
+Brightness 1.0,true_negatives,True,14.000000,14
+Brightness 1.0,false_positives,True,0.000000,0
+Brightness 1.0,false_negatives,True,2.000000,2
+Brightness 1.0,true_positives,True,8.000000,8
+Brightness 1.0,precision (n/a when nothing predicted counterfeit),True,1.0,1.0
+Brightness 1.0,TN+FP+FN+TP == 24,True,,
+Brightness 1.0,n_changed,True,0,0
+Brightness 1.0,new_errors,True,0,0
+Brightness 1.0,fixed_errors,True,0,0
+Brightness 1.0,mean_margin_authentic,True,0.886950,0.88695
+Brightness 1.0,mean_margin_counterfeit,True,0.449450,0.44945
+Brightness 1.0,24 per-image rows,True,24,24
+Brightness 1.0,per-image predicted labels,True,,
+Brightness 1.0,per-image decision values,True,<= 0.0001,4.69e-06
+Resolution original,label == (decision_value > 0),True,,
+Resolution original,accuracy,True,0.916667,0.916667
+Resolution original,recall,True,0.800000,0.8
+Resolution original,f1,True,0.888889,0.888889
+Resolution original,true_negatives,True,14.000000,14
+Resolution original,false_positives,True,0.000000,0
+Resolution original,false_negatives,True,2.000000,2
+Resolution original,true_positives,True,8.000000,8
+Resolution original,precision (n/a when nothing predicted counterfeit),True,1.0,1.0
+Resolution original,TN+FP+FN+TP == 24,True,,
+Resolution original,n_changed,True,0,0
+Resolution original,new_errors,True,0,0
+Resolution original,fixed_errors,True,0,0
+Resolution original,mean_margin_authentic,True,0.886950,0.88695
+Resolution original,mean_margin_counterfeit,True,0.449450,0.44945
+Resolution original,24 per-image rows,True,24,24
+Resolution original,per-image predicted labels,True,,
+Resolution original,per-image decision values,True,<= 0.0001,4.69e-06
+Orientation 0°,label == (decision_value > 0),True,,
+Orientation 0°,accuracy,True,0.916667,0.916667
+Orientation 0°,recall,True,0.800000,0.8
+Orientation 0°,f1,True,0.888889,0.888889
+Orientation 0°,true_negatives,True,14.000000,14
+Orientation 0°,false_positives,True,0.000000,0
+Orientation 0°,false_negatives,True,2.000000,2
+Orientation 0°,true_positives,True,8.000000,8
+Orientation 0°,precision (n/a when nothing predicted counterfeit),True,1.0,1.0
+Orientation 0°,TN+FP+FN+TP == 24,True,,
+Orientation 0°,n_changed,True,0,0
+Orientation 0°,new_errors,True,0,0
+Orientation 0°,fixed_errors,True,0,0
+Orientation 0°,mean_margin_authentic,True,0.886950,0.88695
+Orientation 0°,mean_margin_counterfeit,True,0.449450,0.44945
+Orientation 0°,24 per-image rows,True,24,24
+Orientation 0°,per-image predicted labels,True,,
+Orientation 0°,per-image decision values,True,<= 0.0001,4.69e-06
+Brightness 0.4,label == (decision_value > 0),True,,
+Brightness 0.4,accuracy,True,0.958333,0.958333
+Brightness 0.4,recall,True,0.900000,0.9
+Brightness 0.4,f1,True,0.947368,0.947368
+Brightness 0.4,true_negatives,True,14.000000,14
+Brightness 0.4,false_positives,True,0.000000,0
+Brightness 0.4,false_negatives,True,1.000000,1
+Brightness 0.4,true_positives,True,9.000000,9
+Brightness 0.4,precision (n/a when nothing predicted counterfeit),True,1.0,1.0
+Brightness 0.4,TN+FP+FN+TP == 24,True,,
+Brightness 0.4,n_changed,True,1,1
+Brightness 0.4,new_errors,True,0,0
+Brightness 0.4,fixed_errors,True,1,1
+Brightness 0.4,mean_margin_authentic,True,0.657968,0.657966
+Brightness 0.4,mean_margin_counterfeit,True,0.482002,0.482001
+Brightness 0.4,24 per-image rows,True,24,24
+Brightness 0.4,per-image predicted labels,True,,
+Brightness 0.4,per-image decision values,True,<= 0.0001,7.80e-06
+Brightness 0.6,label == (decision_value > 0),True,,
+Brightness 0.6,accuracy,True,0.875000,0.875
+Brightness 0.6,recall,True,0.800000,0.8
+Brightness 0.6,f1,True,0.842105,0.842105
+Brightness 0.6,true_negatives,True,13.000000,13
+Brightness 0.6,false_positives,True,1.000000,1
+Brightness 0.6,false_negatives,True,2.000000,2
+Brightness 0.6,true_positives,True,8.000000,8
+Brightness 0.6,precision (n/a when nothing predicted counterfeit),True,0.8888888888888888,0.888889
+Brightness 0.6,TN+FP+FN+TP == 24,True,,
+Brightness 0.6,n_changed,True,1,1
+Brightness 0.6,new_errors,True,1,1
+Brightness 0.6,fixed_errors,True,0,0
+Brightness 0.6,mean_margin_authentic,True,0.654069,0.65407
+Brightness 0.6,mean_margin_counterfeit,True,0.483364,0.483364
+Brightness 0.6,24 per-image rows,True,24,24
+Brightness 0.6,per-image predicted labels,True,,
+Brightness 0.6,per-image decision values,True,<= 0.0001,5.72e-06
+Brightness 0.8,label == (decision_value > 0),True,,
+Brightness 0.8,accuracy,True,0.916667,0.916667
+Brightness 0.8,recall,True,0.800000,0.8
+Brightness 0.8,f1,True,0.888889,0.888889
+Brightness 0.8,true_negatives,True,14.000000,14
+Brightness 0.8,false_positives,True,0.000000,0
+Brightness 0.8,false_negatives,True,2.000000,2
+Brightness 0.8,true_positives,True,8.000000,8
+Brightness 0.8,precision (n/a when nothing predicted counterfeit),True,1.0,1.0
+Brightness 0.8,TN+FP+FN+TP == 24,True,,
+Brightness 0.8,n_changed,True,0,0
+Brightness 0.8,new_errors,True,0,0
+Brightness 0.8,fixed_errors,True,0,0
+Brightness 0.8,mean_margin_authentic,True,0.763177,0.763176
+Brightness 0.8,mean_margin_counterfeit,True,0.516829,0.51683
+Brightness 0.8,24 per-image rows,True,24,24
+Brightness 0.8,per-image predicted labels,True,,
+Brightness 0.8,per-image decision values,True,<= 0.0001,5.84e-06
+Brightness 1.2,label == (decision_value > 0),True,,
+Brightness 1.2,accuracy,True,0.875000,0.875
+Brightness 1.2,recall,True,0.800000,0.8
+Brightness 1.2,f1,True,0.842105,0.842105
+Brightness 1.2,true_negatives,True,13.000000,13
+Brightness 1.2,false_positives,True,1.000000,1
+Brightness 1.2,false_negatives,True,2.000000,2
+Brightness 1.2,true_positives,True,8.000000,8
+Brightness 1.2,precision (n/a when nothing predicted counterfeit),True,0.8888888888888888,0.888889
+Brightness 1.2,TN+FP+FN+TP == 24,True,,
+Brightness 1.2,n_changed,True,1,1
+Brightness 1.2,new_errors,True,1,1
+Brightness 1.2,fixed_errors,True,0,0
+Brightness 1.2,mean_margin_authentic,True,0.617157,0.617156
+Brightness 1.2,mean_margin_counterfeit,True,0.349259,0.34926
+Brightness 1.2,24 per-image rows,True,24,24
+Brightness 1.2,per-image predicted labels,True,,
+Brightness 1.2,per-image decision values,True,<= 0.0001,2.84e-06
+Brightness 1.4,label == (decision_value > 0),True,,
+Brightness 1.4,accuracy,True,0.916667,0.916667
+Brightness 1.4,recall,True,0.900000,0.9
+Brightness 1.4,f1,True,0.900000,0.9
+Brightness 1.4,true_negatives,True,13.000000,13
+Brightness 1.4,false_positives,True,1.000000,1
+Brightness 1.4,false_negatives,True,1.000000,1
+Brightness 1.4,true_positives,True,9.000000,9
+Brightness 1.4,precision (n/a when nothing predicted counterfeit),True,0.9,0.9
+Brightness 1.4,TN+FP+FN+TP == 24,True,,
+Brightness 1.4,n_changed,True,2,2
+Brightness 1.4,new_errors,True,1,1
+Brightness 1.4,fixed_errors,True,1,1
+Brightness 1.4,mean_margin_authentic,True,0.414405,0.414405
+Brightness 1.4,mean_margin_counterfeit,True,0.378140,0.37814
+Brightness 1.4,24 per-image rows,True,24,24
+Brightness 1.4,per-image predicted labels,True,,
+Brightness 1.4,per-image decision values,True,<= 0.0001,6.38e-06
+Brightness 1.6,label == (decision_value > 0),True,,
+Brightness 1.6,accuracy,True,0.791667,0.791667
+Brightness 1.6,recall,True,0.800000,0.8
+Brightness 1.6,f1,True,0.761905,0.761905
+Brightness 1.6,true_negatives,True,11.000000,11
+Brightness 1.6,false_positives,True,3.000000,3
+Brightness 1.6,false_negatives,True,2.000000,2
+Brightness 1.6,true_positives,True,8.000000,8
+Brightness 1.6,precision (n/a when nothing predicted counterfeit),True,0.7272727272727273,0.727273
+Brightness 1.6,TN+FP+FN+TP == 24,True,,
+Brightness 1.6,n_changed,True,3,3
+Brightness 1.6,new_errors,True,3,3
+Brightness 1.6,fixed_errors,True,0,0
+Brightness 1.6,mean_margin_authentic,True,0.273009,0.273009
+Brightness 1.6,mean_margin_counterfeit,True,0.343175,0.343175
+Brightness 1.6,24 per-image rows,True,24,24
+Brightness 1.6,per-image predicted labels,True,,
+Brightness 1.6,per-image decision values,True,<= 0.0001,2.18e-06
+Resolution 240 px,label == (decision_value > 0),True,,
+Resolution 240 px,accuracy,True,0.958333,0.958333
+Resolution 240 px,recall,True,0.900000,0.9
+Resolution 240 px,f1,True,0.947368,0.947368
+Resolution 240 px,true_negatives,True,14.000000,14
+Resolution 240 px,false_positives,True,0.000000,0
+Resolution 240 px,false_negatives,True,1.000000,1
+Resolution 240 px,true_positives,True,9.000000,9
+Resolution 240 px,precision (n/a when nothing predicted counterfeit),True,1.0,1.0
+Resolution 240 px,TN+FP+FN+TP == 24,True,,
+Resolution 240 px,n_changed,True,1,1
+Resolution 240 px,new_errors,True,0,0
+Resolution 240 px,fixed_errors,True,1,1
+Resolution 240 px,mean_margin_authentic,True,0.657824,0.657824
+Resolution 240 px,mean_margin_counterfeit,True,0.494860,0.494861
+Resolution 240 px,24 per-image rows,True,24,24
+Resolution 240 px,per-image predicted labels,True,,
+Resolution 240 px,per-image decision values,True,<= 0.0001,6.42e-06
+Resolution 120 px,label == (decision_value > 0),True,,
+Resolution 120 px,accuracy,True,0.916667,0.916667
+Resolution 120 px,recall,True,1.000000,1.0
+Resolution 120 px,f1,True,0.909091,0.909091
+Resolution 120 px,true_negatives,True,12.000000,12
+Resolution 120 px,false_positives,True,2.000000,2
+Resolution 120 px,false_negatives,True,0.000000,0
+Resolution 120 px,true_positives,True,10.000000,10
+Resolution 120 px,precision (n/a when nothing predicted counterfeit),True,0.8333333333333334,0.833333
+Resolution 120 px,TN+FP+FN+TP == 24,True,,
+Resolution 120 px,n_changed,True,4,4
+Resolution 120 px,new_errors,True,2,2
+Resolution 120 px,fixed_errors,True,2,2
+Resolution 120 px,mean_margin_authentic,True,0.153631,0.153631
+Resolution 120 px,mean_margin_counterfeit,True,0.618437,0.618437
+Resolution 120 px,24 per-image rows,True,24,24
+Resolution 120 px,per-image predicted labels,True,,
+Resolution 120 px,per-image decision values,True,<= 0.0001,6.12e-06
+Resolution 60 px,label == (decision_value > 0),True,,
+Resolution 60 px,accuracy,True,0.416667,0.416667
+Resolution 60 px,recall,True,1.000000,1.0
+Resolution 60 px,f1,True,0.588235,0.588235
+Resolution 60 px,true_negatives,True,0.000000,0
+Resolution 60 px,false_positives,True,14.000000,14
+Resolution 60 px,false_negatives,True,0.000000,0
+Resolution 60 px,true_positives,True,10.000000,10
+Resolution 60 px,precision (n/a when nothing predicted counterfeit),True,0.4166666666666667,0.416667
+Resolution 60 px,TN+FP+FN+TP == 24,True,,
+Resolution 60 px,n_changed,True,16,16
+Resolution 60 px,new_errors,True,14,14
+Resolution 60 px,fixed_errors,True,2,2
+Resolution 60 px,mean_margin_authentic,True,-0.512004,-0.512003
+Resolution 60 px,mean_margin_counterfeit,True,0.816317,0.816317
+Resolution 60 px,24 per-image rows,True,24,24
+Resolution 60 px,per-image predicted labels,True,,
+Resolution 60 px,per-image decision values,True,<= 0.0001,3.68e-06
+Resolution 30 px,label == (decision_value > 0),True,,
+Resolution 30 px,accuracy,True,0.416667,0.416667
+Resolution 30 px,recall,True,1.000000,1.0
+Resolution 30 px,f1,True,0.588235,0.588235
+Resolution 30 px,true_negatives,True,0.000000,0
+Resolution 30 px,false_positives,True,14.000000,14
+Resolution 30 px,false_negatives,True,0.000000,0
+Resolution 30 px,true_positives,True,10.000000,10
+Resolution 30 px,precision (n/a when nothing predicted counterfeit),True,0.4166666666666667,0.416667
+Resolution 30 px,TN+FP+FN+TP == 24,True,,
+Resolution 30 px,n_changed,True,16,16
+Resolution 30 px,new_errors,True,14,14
+Resolution 30 px,fixed_errors,True,2,2
+Resolution 30 px,mean_margin_authentic,True,-0.843522,-0.843522
+Resolution 30 px,mean_margin_counterfeit,True,0.910484,0.910484
+Resolution 30 px,24 per-image rows,True,24,24
+Resolution 30 px,per-image predicted labels,True,,
+Resolution 30 px,per-image decision values,True,<= 0.0001,2.31e-06
+Orientation 5°,label == (decision_value > 0),True,,
+Orientation 5°,accuracy,True,0.916667,0.916667
+Orientation 5°,recall,True,0.900000,0.9
+Orientation 5°,f1,True,0.900000,0.9
+Orientation 5°,true_negatives,True,13.000000,13
+Orientation 5°,false_positives,True,1.000000,1
+Orientation 5°,false_negatives,True,1.000000,1
+Orientation 5°,true_positives,True,9.000000,9
+Orientation 5°,precision (n/a when nothing predicted counterfeit),True,0.9,0.9
+Orientation 5°,TN+FP+FN+TP == 24,True,,
+Orientation 5°,n_changed,True,2,2
+Orientation 5°,new_errors,True,1,1
+Orientation 5°,fixed_errors,True,1,1
+Orientation 5°,mean_margin_authentic,True,0.702990,0.70299
+Orientation 5°,mean_margin_counterfeit,True,0.521426,0.521426
+Orientation 5°,24 per-image rows,True,24,24
+Orientation 5°,per-image predicted labels,True,,
+Orientation 5°,per-image decision values,True,<= 0.0001,5.24e-06
+Orientation 15°,label == (decision_value > 0),True,,
+Orientation 15°,accuracy,True,0.875000,0.875
+Orientation 15°,recall,True,0.900000,0.9
+Orientation 15°,f1,True,0.857143,0.857143
+Orientation 15°,true_negatives,True,12.000000,12
+Orientation 15°,false_positives,True,2.000000,2
+Orientation 15°,false_negatives,True,1.000000,1
+Orientation 15°,true_positives,True,9.000000,9
+Orientation 15°,precision (n/a when nothing predicted counterfeit),True,0.8181818181818182,0.818182
+Orientation 15°,TN+FP+FN+TP == 24,True,,
+Orientation 15°,n_changed,True,3,3
+Orientation 15°,new_errors,True,2,2
+Orientation 15°,fixed_errors,True,1,1
+Orientation 15°,mean_margin_authentic,True,0.447855,0.447855
+Orientation 15°,mean_margin_counterfeit,True,0.541082,0.541082
+Orientation 15°,24 per-image rows,True,24,24
+Orientation 15°,per-image predicted labels,True,,
+Orientation 15°,per-image decision values,True,<= 0.0001,2.35e-06
+Orientation 180°,label == (decision_value > 0),True,,
+Orientation 180°,accuracy,True,0.958333,0.958333
+Orientation 180°,recall,True,0.900000,0.9
+Orientation 180°,f1,True,0.947368,0.947368
+Orientation 180°,true_negatives,True,14.000000,14
+Orientation 180°,false_positives,True,0.000000,0
+Orientation 180°,false_negatives,True,1.000000,1
+Orientation 180°,true_positives,True,9.000000,9
+Orientation 180°,precision (n/a when nothing predicted counterfeit),True,1.0,1.0
+Orientation 180°,TN+FP+FN+TP == 24,True,,
+Orientation 180°,n_changed,True,1,1
+Orientation 180°,new_errors,True,0,0
+Orientation 180°,fixed_errors,True,1,1
+Orientation 180°,mean_margin_authentic,True,0.693023,0.693023
+Orientation 180°,mean_margin_counterfeit,True,0.381839,0.38184
+Orientation 180°,24 per-image rows,True,24,24
+Orientation 180°,per-image predicted labels,True,,
+Orientation 180°,per-image decision values,True,<= 0.0001,6.00e-06
+Orientation flip,label == (decision_value > 0),True,,
+Orientation flip,accuracy,True,0.958333,0.958333
+Orientation flip,recall,True,0.900000,0.9
+Orientation flip,f1,True,0.947368,0.947368
+Orientation flip,true_negatives,True,14.000000,14
+Orientation flip,false_positives,True,0.000000,0
+Orientation flip,false_negatives,True,1.000000,1
+Orientation flip,true_positives,True,9.000000,9
+Orientation flip,precision (n/a when nothing predicted counterfeit),True,1.0,1.0
+Orientation flip,TN+FP+FN+TP == 24,True,,
+Orientation flip,n_changed,True,1,1
+Orientation flip,new_errors,True,0,0
+Orientation flip,fixed_errors,True,1,1
+Orientation flip,mean_margin_authentic,True,0.842035,0.842035
+Orientation flip,mean_margin_counterfeit,True,0.455571,0.455571
+Orientation flip,24 per-image rows,True,24,24
+Orientation flip,per-image predicted labels,True,,
+Orientation flip,per-image decision values,True,<= 0.0001,5.53e-06
+reference rows,all reference rows identical,True,,
