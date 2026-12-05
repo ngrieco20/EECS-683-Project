@@ -147,6 +147,9 @@ background context here; this dataset does not label which type each counterfeit
 
 - Validation is 24 images from 12 chips; the final model makes 2 errors. Held-out-fold
   results add 10 errors from 6 chips but come from refit models, not the final one.
+- Because most parts appear in only one class, this dataset cannot show how much of the
+  91.7% validation accuracy comes from part recognition rather than counterfeit-specific
+  cues.
 - Nearest images use Euclidean distance on the 2048-dimensional features, the geometry
   of the RBF kernel; the SVM weights only its support vectors, so this is evidence of
   similarity, not a full explanation of the decision.
@@ -171,7 +174,9 @@ background context here; this dataset does not label which type each counterfeit
 > clean clones of part types with few counterfeit examples, back-only or distant photos,
 > and seller-controlled lighting that moves near-boundary parts. Defenses include
 > collecting counterfeits for every part, a separate marking check, front-view and
-> fixed-distance capture, and manual review of low-margin cases.
+> fixed-distance capture, and manual review of low-margin cases. Because most parts
+> appear in only one class, this dataset cannot show how much of the 91.7% validation
+> accuracy comes from part recognition rather than counterfeit-specific cues.
 
 ## How to Run
 
