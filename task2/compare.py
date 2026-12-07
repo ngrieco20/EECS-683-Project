@@ -15,12 +15,14 @@ import torch
 
 from task2.common import SEED, load_dataset, prepare_split, load_extractor, features, score
 from task2.inference import PACKAGE, SPLIT, resolve_weights_cache
+from task2.errors import add_show_errors_argument, save_errors
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--dataset', type=Path, required=True)
     parser.add_argument('--weights-cache', type=Path)
+    add_show_errors_argument(parser)
     args = parser.parse_args()
     out = PACKAGE / 'local/comparison'
     out.mkdir(parents=True, exist_ok=True)
@@ -67,6 +69,11 @@ def main():
     table.to_csv(out / 'comparison.csv')
     predictions.to_csv(out / 'validation_predictions.csv', index=False)
     (out / 'selected_settings.json').write_text(json.dumps(selected, indent=2) + '\n')
+    if args.show_errors:
+        records = frame.iloc[validation].copy()
+        records['path'] = [args.dataset / name for name in records.image_identifier]
+        save_errors(records, {name: predictions[f'{slug}_prediction']
+                             for name, slug, _, _ in variants}, PACKAGE / 'results')
     reference = pd.read_csv(PACKAGE / 'results/validation_predictions.csv')
     columns = [f'{slug}_prediction' for _, slug, _, _ in variants]
     np.testing.assert_array_equal(predictions.image_identifier, reference.image_identifier)

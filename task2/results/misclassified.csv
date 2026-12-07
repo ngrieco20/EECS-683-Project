@@ -1,0 +1,3 @@
+method,image_identifier,filename,actual_label,predicted_label,other_side_filename,other_side_predicted_label
+RBF SVM,Counterfeit/C-T-28SOP-05B-SM.png,C-T-28SOP-05B-SM.png,1,0,C-T-28SOP-05F-SM.png,1
+RBF SVM,Counterfeit/C-T-64QFP-12B-SM.png,C-T-64QFP-12B-SM.png,1,0,C-T-64QFP-12F-SM.png,1

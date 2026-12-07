@@ -8,6 +8,7 @@ import pandas as pd
 
 from task2.inference import ICDetector, PACKAGE, validation_data
 from task2.common import score
+from task2.errors import add_show_errors_argument, save_errors
 
 
 def main():
@@ -16,6 +17,7 @@ def main():
     parser.add_argument("--weights-cache", type=Path)
     parser.add_argument("--device", choices=["cpu", "auto", "mps", "cuda"], default="cpu")
     parser.add_argument("--output", type=Path, default=PACKAGE / "local/verification.csv")
+    add_show_errors_argument(parser)
     args = parser.parse_args()
     records = validation_data(args.dataset)
     detector = ICDetector(device=args.device, weights_cache=args.weights_cache)
@@ -29,6 +31,8 @@ def main():
     result["predicted_label"] = predictions
     args.output.parent.mkdir(parents=True, exist_ok=True)
     result.to_csv(args.output, index=False)
+    if args.show_errors:
+        save_errors(records, {"RBF SVM": predictions}, PACKAGE / "results")
     print(pd.Series(score(records.true_label, predictions)).to_string())
     print("Verified: all 24 predictions match the Task 2 reference.")
     print(f"Saved {args.output}")
