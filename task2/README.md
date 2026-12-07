@@ -65,13 +65,46 @@ python -m task2.compare --dataset '../Larger counterfeit IC detection dataset'
 python -m task2.reproduce --dataset '../Larger counterfeit IC detection dataset'
 # Verify the included winning model on the 24 validation images.
 python -m task2.evaluate --dataset '../Larger counterfeit IC detection dataset'
+# Save validation errors with paired-side predictions.
+python -m task2.evaluate --dataset '../Larger counterfeit IC detection dataset' --show-errors
 # Classify new images: 0 = authentic, 1 = counterfeit.
 python -m task2.predict IMAGE_FOLDER
 # Run lightweight crop, split, and model-interface checks.
 python -m unittest discover -s task2/tests
 ```
 
-Outputs go to ignored `task2/local/`; commands preserve the included model and
+## Where to Find the CSVs and Misclassified Images
+
+All paths below are relative to the **repository root**, not the dataset folder.
+
+| Output | Location | When it is written |
+|---|---|---|
+| Full validation classification CSV (all 24 images) | `task2/local/verification.csv` | Every `task2.evaluate` run; use `--output PATH` to change this CSV's location. |
+| Misclassified-image CSV (errors only, with paired-side predictions) | `task2/results/misclassified.csv` | Every run of `evaluate`, `compare`, or `reproduce` with `--show-errors`. |
+| Misclassified-image gallery | `task2/results/misclassified/index.html` | Every run of `evaluate`, `compare`, or `reproduce` with `--show-errors`. |
+| Full five-method classification CSV | `task2/local/comparison/validation_predictions.csv` | Every `task2.compare` run. |
+| Five-method metrics CSV | `task2/local/comparison/comparison.csv` | Every `task2.compare` run. |
+
+**To see the misclassified images, open `task2/results/misclassified/index.html`
+in a web browser.** The images are embedded in that HTML file; there are no
+separate PNG/JPG copies in the folder. The original dataset images stay unchanged.
+The gallery and error CSV always use the fixed locations above, even when
+`evaluate --output` changes the full classification CSV's destination.
+
+`--show-errors` is available on `evaluate`, `compare`, and `reproduce`. Open
+`task2/results/misclassified/index.html` to view each error's image, filename,
+actual label, predicted label, and the paired front/back image's predicted label.
+Paired predictions come from the same validation run and method, even when that
+side was classified correctly. Comparison reports include errors for all five
+methods and identify the method. A missing or ambiguous pair is marked unavailable.
+
+Each flagged run replaces `task2/results/misclassified.csv` and the single gallery
+in `task2/results/misclassified/`. Images are embedded in the HTML, so stale image
+copies cannot accumulate. With zero errors, the CSV contains headers only and the
+gallery says there are no misclassified images. Runs without the flag leave the
+last error report untouched. Existing classification CSVs are still produced.
+
+Other outputs go to ignored `task2/local/`; commands preserve the included model and
 recorded results. `results/comparison.csv` and `results/validation_predictions.csv`
 contain the five-method metrics and predictions. Run settings are in
 `results/run_metadata.json` and `model/metadata.json`.

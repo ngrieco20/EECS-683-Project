@@ -13,6 +13,7 @@ from sklearn.svm import SVC
 
 from task2.inference import MODEL_INFO, PACKAGE, SPLIT, resolve_weights_cache
 from task2.common import load_dataset, prepare_split, load_extractor, features
+from task2.errors import add_show_errors_argument, save_errors
 
 
 def main():
@@ -20,6 +21,7 @@ def main():
     parser.add_argument("--dataset", type=Path, required=True)
     parser.add_argument("--weights-cache", type=Path)
     parser.add_argument("--output", type=Path, default=PACKAGE / "local/reproduced_svm.joblib")
+    add_show_errors_argument(parser)
     args = parser.parse_args()
     frame, train, validation = prepare_split(load_dataset(args.dataset.resolve()), SPLIT)
     device = torch.device("cpu")
@@ -30,8 +32,13 @@ def main():
                            ("classifier", SVC(kernel="rbf", C=10.0, gamma="scale", class_weight=None))])
     classifier.fit(X[train], frame.true_label.to_numpy()[train])
     expected = pd.read_csv(PACKAGE / "results/validation_predictions.csv").set_index("image_identifier")
-    np.testing.assert_array_equal(classifier.predict(X[validation]),
+    predictions = classifier.predict(X[validation])
+    np.testing.assert_array_equal(predictions,
                                   expected.loc[frame.iloc[validation].image_identifier].svm_prediction)
+    if args.show_errors:
+        records = frame.iloc[validation].copy()
+        records['path'] = [args.dataset / name for name in records.image_identifier]
+        save_errors(records, {"RBF SVM": predictions}, PACKAGE / "results")
     # Keep the canonical handoff artifact unchanged.
     info = json.loads(MODEL_INFO.read_text())
     bundle = {"classifier": classifier, "feature_mode": "resnet", "crop": False,
