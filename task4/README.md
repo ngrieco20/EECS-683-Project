@@ -157,7 +157,7 @@ background context here; this dataset does not label which type each counterfeit
   approximate for rectangular packages.
 - The four earlier logistic-regression versions saved labels only, so they have no margins.
 
-## Report Paragraph (paste-ready)
+## Summary
 
 > The final detector misclassified 2 of 24 validation images, both counterfeit back views
 > (C-T-28SOP-05B, margin −0.24; C-T-64QFP-12B, −0.10), which all four earlier versions
