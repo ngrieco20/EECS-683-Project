@@ -1,4 +1,4 @@
-Task 1(a): Selected AI Methodology
+## Task 1(a): Selected AI Methodology
 
 Method: We use a pretrained ResNet-50 to extract features from each IC image, then train a logistic regression classifier on those features. The code is in task1_baseline.py.
 
